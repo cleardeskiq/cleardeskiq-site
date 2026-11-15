@@ -1,0 +1,981 @@
+# ClearDesk IQ: full plain-text content of the main pages
+
+Generated from the site HTML on 2026-11-14. Facts as stated on each page. Page map: https://cleardeskiq.com/llms.txt
+
+===== https://cleardeskiq.com/index.html
+Contractors
+Restaurants
+See which jobs made money. Pay once, not every month.
+Busy, but is it profit?
+Another monthly bill?
+Who still owes you?
+ClearDesk IQ is a Windows app for small contractors: record a cost once, watch each job's profit update, see who still owes you. $79.99 once.
+Get it on the Microsoft Store - $79.99 once
+Or try the free job profit check below
+Pay once, nothing renews
+Records stay on your PC
+Works offline, no account
+Export to Excel or CSV any time
+Windows 10 or 11 PC only. Buy and install from the Microsoft Store.
+ClearDesk IQ · Jobs & profit
+Estimate, contract before tax $34,992.00
+Spent so far, recorded costs $15,602.00
+Forecast profit, 25.5% margin $8,940.00
+Sample company, fictional data. Screen from ClearDesk IQ 1.0.2.
+Did that job make money?
+Type your numbers. See the profit in red or green.
+Runs in your browser. Nothing you type is stored or sent. Overhead is left at zero here. The full job profitability calculator adds overhead, labor and a target margin.
+Price you charge ($)
+Materials ($)
+Labor hours
+Labor cost per hour ($)
+Profit
+$2,300
+Healthy Margin 23.5%
+Total cost $7,500
+Target margin: 20% . Green at or above target, amber from 10% up to target, red for a loss or under 10%.
+Track every job like this. Get it on the Microsoft Store
+Sound familiar?
+Six common complaints, and what ClearDesk IQ does about each
+Busy, but is it profit?
+See each job's profit in red or green.
+Another monthly bill
+$79.99 once. No monthly fee.
+Your data, their servers
+Records stay on your PC. Export to Excel or CSV any time.
+Typing it twice
+Enter a cost once. The job's profit updates.
+Who still owes you?
+One list, with the days each invoice is overdue.
+Made for big firms
+Simple enough for a small crew.
+See how it works
+How it works
+How do you get from purchase to profit?
+Three steps, and no account to create.
+Buy and install
+Buy ClearDesk IQ once in the Microsoft Store and install it on your Windows PC. No account to create.
+Add a customer and a bid
+Enter the customer, price the work line by line, and see the margin before you send the PDF.
+See the profit
+Each job compares the bid with what you have spent and forecasts the final profit. Profit review flags what to fix.
+Real screens
+See it on a real job
+Screens from ClearDesk IQ 1.0.2, using the built-in sample company. Names and numbers are fictional.
+See the profit before the job is over.
+Each job compares what you estimated with what you have spent, and forecasts the final profit.
+Sample company, fictional data.
+ClearDesk IQ · Jobs & profit
+Who still owes you, and for how long.
+Outstanding and overdue invoices in one list. Record a payment in one click.
+Sample company, fictional data.
+ClearDesk IQ · Invoices and payments
+Finds the jobs and bills that leak money.
+The bonus Profit review flags losing jobs, late invoices and missing details, and says why.
+Sample company, fictional data.
+ClearDesk IQ · Profit review
+Price, openly
+What are you paying now?
+Type what you pay each month now. These are example prices, not quotes.
+Paying monthly now? Type your number and compare it with $79.99 once.
+Monthly fee you pay ($)
+Years
+Over 3 years, a $40 a month plan costs $1,440. ClearDesk IQ costs $79.99 once.
+Runs in your browser. Nothing you type is stored or sent. See the full comparison .
+$79.99 once. The Microsoft Store shows the final price, including any tax, at checkout.
+What it does not do
+Windows PC only. No Mac, phone or tablet app.
+No bank feeds. You enter amounts yourself.
+No payroll and no tax filing.
+It does not send email for you. It creates the PDF; you send it.
+It does not send payment reminders or take card payments.
+Who is behind ClearDesk IQ
+ClearDesk IQ is made and supported by the ClearDesk IQ team. It is sold and installed through the Microsoft Store.
+Your records stay on your own computer. We do not hold a copy.
+Questions and support: summitechconsulting@gmail.com
+Read our Privacy and Terms pages.
+Questions
+Questions people ask first
+What is ClearDesk IQ?
+A Windows app for small contractors. It tracks quotes, jobs, invoices, expenses, crew hours and job profit in one place.
+How much does it cost?
+$79.99 once, on the Microsoft Store. No monthly fee. The Store shows the final price at checkout.
+What do I need to run it?
+A Windows 10 (version 2004 or later) or Windows 11 PC, 64-bit.
+Does it need an account or internet?
+No account to create. It works offline.
+Where are my records?
+On your own computer. Keep regular backups. Nothing is sent to us.
+What does it not do?
+No bank feeds, payroll, tax filing, email sending, payment reminders or card payments. The box above lists every limit.
+Can I export my data?
+Yes. Export to Excel or CSV any time.
+Does it work on a phone or Mac?
+No. ClearDesk IQ is a Windows PC app only.
+All questions
+See which jobs made money. Pay once, not every month.
+$79.99 once on the Microsoft Store. No monthly fees.
+Get it on the Microsoft Store - $79.99 once
+Email me the link
+Get it on the Microsoft Store - $79.99 once
+Guides
+Short pages that start from one real job problem, with the free calculators to test the numbers.
+Answers
+Job costing app with no monthly fee
+Spreadsheets vs a job profit app
+Subscription software vs a one-time Windows app
+By trade
+Plumbers
+Electricians
+Painters
+Handymen
+Remodelers
+Landscapers
+
+===== https://cleardeskiq.com/contractors/index.html
+Home / For contractors
+For contractors · Available now
+Which jobs made money? Who still owes you?
+Built by a contractor, for contractors.
+ClearDesk IQ for contractors: bids, jobs, invoices, job costs and crew hours in one Windows app. A business money-and-time tool: a complete business management system. $79.99 once. No monthly fees.
+Get it on the Microsoft Store
+Windows 10 (version 2004 or later) or Windows 11, 64-bit. No account to create. Works offline.
+Paying monthly now? Type your number and compare it with $79.99 once.
+Monthly fee you pay ($)
+Years
+Over 3 years, a $40 a month plan costs $1,440. ClearDesk IQ costs $79.99 once.
+Runs in your browser. Nothing you type is stored or sent. See the full comparison .
+One payment, no monthly fees
+Records stay on your PC
+Works offline
+No account to create
+No contract to sign
+Nothing renews
+Export any time (Excel or CSV)
+Try the sample company first
+How it works
+How do you see a job's profit?
+Three steps from your first bid to a profit number you can act on.
+Buy and install
+Buy ClearDesk IQ once in the Microsoft Store and install it on your Windows PC. No account to create.
+Add a customer and a bid
+Enter the customer, price the work line by line, and see the margin before you send the PDF.
+See the profit
+Each job compares the bid with what you have spent and forecasts the final profit. Profit review flags what to fix.
+Built for the trades
+Which of these costs you money?
+Finding out a job lost money after it is finished.
+Each job compares the estimate with what you have spent and forecasts the final profit while the work is still going.
+No clear list of who owes you.
+Money to collect lists overdue invoices by age (1 to 7 days, 8 to 30 days, over 30 days), deposits not invoiced and finished work not invoiced.
+Crew hours that never make it onto the job.
+Approved hours become the job's labor cost , at regular and overtime rates, on the job they belong to.
+A discount that quietly wipes out the profit on a bid.
+A minimum-profit floor on every estimate, with overhead and target margin built in.
+Change orders and retainage tracked on scraps of paper.
+Change orders get their own budget , and progress invoices track retainage still held.
+Software fees every month, even in a slow season.
+One payment of $79.99. No subscription and no monthly bill.
+Job profit
+Will this job make money before it ends?
+Every job compares what you bid with what you have spent, by category, and forecasts where it will finish.
+Estimate versus actual for materials, labor, subs and equipment
+Forecast final cost, profit and margin
+Change orders with their own budget
+ClearDesk IQ · Jobs & profit
+A kitchen remodel tracked against its estimate. Example data.
+Who owes you
+Who owes you, and how late?
+Invoices come straight from the job, so finished work does not go unbilled.
+Overdue invoices with the number of days late
+Deposits not invoiced and finished work not invoiced
+Retainage still held, and partial payments
+ClearDesk IQ · Invoices & payments
+Outstanding and overdue at a glance. Example data.
+Crew hours
+Where do your crew hours go?
+Hours become labor cost the moment you approve them.
+Regular and overtime rates for each employee
+Hours against a job or company overhead
+Approved wages not yet paid, tracked
+ClearDesk IQ · Employees & time
+Approved hours and wages owed. Example data.
+Job costing software for contractors on Windows
+Contractor job profit app for Windows
+ClearDesk IQ is a job costing app for contractors. It compares each job's bid with what you have spent, forecasts final profit and margin, and shows who still owes you. It runs on your Windows PC, works offline, and needs no account to create.
+Get it on the Microsoft Store
+Everything included
+What does a job look like from bid to paid?
+Every feature below is in the app today, for one payment.
+Bids that protect your margin
+Line items for materials, labor, subs and equipment, with overhead, target margin, tax, deposit and a minimum-profit floor. PDF estimates and follow-up dates.
+Job profit, live
+An accepted bid becomes the job. Estimate versus actual by category, change orders, and forecast final cost and profit.
+Get paid for every stage
+Deposit, progress and final invoices by amount or percent complete, retainage, partial payments, and days late on every overdue invoice.
+Job costs with receipts
+Record each cost against the job or company overhead, paid or unpaid, with the receipt photo attached.
+Crew hours and labor cost
+Employees with regular and overtime rates. Draft hours change nothing until approved; approved hours land on the job as labor cost.
+Bonus: profit-leak detector
+Profit review flags losing jobs, jobs under margin, invoices over 30 days late, unbilled extras and missing details.
+13-week cash plan
+See a low-cash week coming, and test what slow-paying customers would do to it.
+Bring your lists, hand off clean files
+Import customers or a price list from Excel or CSV. Export to Excel or CSV.
+Office PC and job-site laptops
+Laptops share records with the office over your own network and keep working offline. A crew role limits what a field laptop can see.
+Made for trades like yours
+General contractors
+Remodelers
+Painters
+Electricians
+Plumbers
+HVAC
+Roofers
+Handymen
+Carpenters
+Landscapers
+Flooring
+Concrete
+What it does not do
+So you can decide quickly.
+It does not file taxes or run payroll.
+It does not connect to bank feeds. You enter amounts yourself.
+It does not send email for you. It creates the PDF; you send it.
+No phone, tablet, Mac or web version. It is a Windows desktop app.
+Who is behind ClearDesk IQ
+ClearDesk IQ is made and supported by the ClearDesk IQ team. It is sold and installed through the Microsoft Store.
+Your records stay on your own computer. We do not hold a copy.
+Questions and support: summitechconsulting@gmail.com
+Read our Privacy and Terms pages.
+Would you know each job's profit today?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+Guides
+Short pages that start from one real job problem, with the free calculators to test the numbers.
+Answers
+Job costing app with no monthly fee
+Spreadsheets vs a job profit app
+Subscription software vs a one-time Windows app
+By trade
+Plumbers
+Electricians
+Painters
+Handymen
+Remodelers
+Landscapers
+
+===== https://cleardeskiq.com/restaurants/index.html
+Contractors
+Restaurants
+What does that plate really cost?
+Do you know a plate's real cost?
+Fees for everything?
+Locked in?
+ClearDesk IQ Restaurant Edition is a Windows app: cost every plate from your ingredients, see food cost % and prime cost, and price each dish to hit your target. $79.99 once.
+Get it on the Microsoft Store - $79.99 once
+Or try the free food cost calculator
+Pay once, nothing renews
+Records stay on your PC
+Export to Excel or CSV any time
+Windows 10 or 11 PC only. Not available on Mac, phone or tablet.
+Honest limits
+No POS link. Daily sales are typed in by hand.
+One location.
+Windows PC only.
+No payroll and no tax filing.
+Sound familiar?
+Six common restaurant complaints, and the answer
+Do you know a plate's real cost?
+Plate cost and food cost % from your ingredient prices.
+Fees for everything
+$79.99 once. No monthly fees.
+Food cost found too late
+Know your food cost before month-end.
+Locked in
+No contract. Nothing renews.
+Prices rose, menu didn't
+Test a new price with the food cost calculator before you change the menu.
+Numbers in a notebook
+Export to Excel or CSV any time.
+Free, first
+Try the food cost calculator
+Enter one dish: its ingredients, what you paid for each, and the selling price. You see plate cost, food cost % and the price for your target. It runs in your browser, and nothing is stored.
+Open the food cost calculator Open the prime cost calculator
+Be clear before you buy
+Daily sales are typed in by hand
+The Restaurant Edition has no POS link. You enter each day's sales yourself. It is built for one location, on a Windows PC.
+Know your food cost before month-end. Recipe costing, vendor price alerts, inventory, daily sales and prime cost.
+What does that plate really cost?
+$79.99 once on the Microsoft Store. No monthly fees.
+Get it on the Microsoft Store - $79.99 once
+Running a contracting business instead? See the contractor edition.
+
+===== https://cleardeskiq.com/features.html
+Home / Features
+What can ClearDesk IQ do for your business?
+Quotes, jobs, invoices, expenses, employee hours, profit and cash in one Windows app, for one payment. A business money-and-time tool: a complete business management system for small businesses.
+Get it on the Microsoft Store $79.99 one time
+Overview
+Quotes and estimates
+Jobs and projects
+Invoices and getting paid
+Expenses
+Employee hours
+Bonus: profit-leak detector
+13-week cash plan
+Import and export
+Office and laptop on your own network
+Records that stay yours
+Help built in
+Overview
+What needs attention today?
+Open the app and see what matters today, without building a report.
+Outstanding invoices, forecast job profit, net cash activity and current jobs
+Quick entry for a customer, estimate, job, expense, invoice or employee time
+Money to collect: overdue invoices by age (1 to 7 days, 8 to 30 days, over 30 days), deposits not invoiced, finished work not invoiced and retainage still held
+Reminder and Payment buttons on every line, and bids waiting for an answer
+A job profit chart: one bar per current job, green for profit and red for a forecast loss
+ClearDesk IQ · Overview
+Quotes and estimates
+Will this bid still make money?
+Build the estimate from your real costs and see the profit before the customer does.
+Line items by category: materials, labor, subcontractor, equipment and more
+Overhead on costs, target margin, tax on chosen lines, deposit and discounts
+A minimum-profit floor so a discount cannot quietly erase the job
+A price book for items you quote often
+PDF estimates, follow-up dates and a bid register with won, sent and draft bids
+Accept an estimate and it becomes the job, with no retyping
+ClearDesk IQ · Edit estimate
+ClearDesk IQ · Estimates & bids
+Jobs and projects
+Is each job still making money?
+Every job compares what you estimated with what you have spent, and forecasts where it will finish.
+Estimate versus actual cost by category
+Recorded costs, forecast final cost and forecast profit with margin
+Change orders with their own budget
+Job PDF report
+A project register with contract value, forecast profit and margin for every job
+ClearDesk IQ · Jobs & profit
+ClearDesk IQ · Jobs & profit
+Invoices and getting paid
+Are all your finished jobs invoiced?
+Invoices come straight from the job, so nothing finished goes unbilled.
+Deposit, progress and final invoices, by amount or by percent complete
+Retainage, tax and due dates
+Record full or partial payments; cash activity updates for you
+Overdue invoices stand out with the number of days late
+Your own PayPal.me, Venmo, Square or Stripe payment link printed on invoices with a balance
+PDF invoices and customer statements
+ClearDesk IQ · Invoices & payments
+Expenses
+Where did the money go, and where is the receipt?
+Record a cost once and it counts against the right job, or against company overhead.
+Expenses by job or by business overhead, with categories
+Paid and unpaid costs, so cash and job cost both stay right
+Receipt photos attached to the expense
+Other income for money that is not an invoice payment
+Company overhead for rent, insurance, vehicles and other shared costs
+ClearDesk IQ · Expenses & income
+Employee hours
+What do crew hours cost the job?
+Hours become money the moment you approve them, on the right job.
+Employees with regular and overtime rates
+Hours against a job or company overhead
+Draft hours have no financial effect until you approve them
+Approved hours become the job's labor cost automatically
+Past entries keep the rate that applied on that day
+Track approved wages that are not yet paid
+ClearDesk IQ · Employees & time
+Bonus: profit-leak detector
+Where is the money leaking out?
+Profit review reads your saved records and explains what needs attention, with a next step for each flag.
+Projected losses and invoices more than 30 days late
+Jobs running under their margin, by original estimate category
+Billing gaps: milestones, submitted extras and late invoices
+Data checks: incomplete forecasts, draft time and missing details
+Save the full review as a PDF
+ClearDesk IQ · Profit review
+13-week cash plan
+Will cash run short in the next 13 weeks?
+Plan the next 13 weeks of receipts and payments, and stress-test it.
+Opening cash, a minimum cash buffer and weekly receipts and payments
+Projected cash for every week
+A stressed forecast if expected receipts fall short by the percentage you choose
+The first week cash is projected to drop below your buffer
+ClearDesk IQ · 13-week cash plan
+Import and export
+Can I bring my records in, and take them out?
+Start without retyping, and hand your accountant clean files.
+Import a customer list or price list from Excel (.xlsx) or CSV
+Columns matched for you, with a live preview and problem rows listed by row number
+Each import can be undone
+Export an Excel workbook of your records
+CSV files: customers, invoices, payments and expenses
+Profit and loss, job reports and statements
+ClearDesk IQ · Getting started
+What else keeps it simple?
+Office and laptop on your own network
+Connect the office computer and laptops on the same network. A laptop finds the office and asks to join; the office approves it. Laptops keep working offline and sync when they are back. A crew role limits what a field laptop can see and do.
+Records that stay yours
+Everything is saved on your computer, not on our servers. No account. One-click Backup saves a complete file with photos, and automatic recovery copies are kept before changes. Uninstalling does not delete your records.
+Help built in
+141 searchable help articles inside the app, with steps, a check that it worked, and help codes for support. They work offline. The same articles are in the online help center.
+ClearDesk IQ · Help & troubleshooting
+In-app help: search works offline and stays on your computer.
+What ClearDesk IQ does not do
+So you can decide quickly:
+It does not file taxes or run payroll.
+It does not connect to bank feeds. You enter amounts yourself.
+It does not send email for you. It creates the PDF; you send it.
+No point-of-sale or inventory features.
+No phone, tablet, Mac or web version. It is a Windows desktop app.
+Could one app run the whole business?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/pricing.html
+Home / Pricing
+What do you pay a month now? Compare it to $79.99 once.
+ClearDesk IQ costs $79.99 once, on the Microsoft Store. Every feature is included. No subscription, and nothing renews.
+Get it on the Microsoft Store
+Everything included
+$79.99
+One time, USD
+Quotes, jobs, invoices, expenses and employee hours
+Profit review, the bonus profit-leak detector
+13-week cash plan, reports and exports
+Import from Excel or CSV; export to Excel or CSV
+Office computer and laptops on your own network
+141 built-in help articles
+Get it on the Microsoft Store
+The Microsoft Store shows the final price, including any tax, at checkout. Updates are delivered through the Microsoft Store.
+What does one payment mean?
+No subscription. Nothing renews and nothing bills you every month.
+No account to keep paid. Your records are on your computer, so they never sit behind a lapsed plan.
+Slow seasons cost nothing. The app keeps working whether you have one job or twenty.
+No sales call. The price is here. Buy it in the Microsoft Store and install it from there.
+Requirements: Windows 10 (version 2004 or later) or Windows 11, 64-bit (x64). Full requirements .
+What does a monthly plan cost over time?
+Business software is often sold by the month. The figures below are example monthly prices to show how the cost adds up. They are not quotes for any particular product.
+Total paid over time, before tax
+Plan 1 year 3 years 5 years
+Example: $25 a month $300 $900 $1,500
+Example: $50 a month $600 $1,800 $3,000
+Example: $80 a month $960 $2,880 $4,800
+ClearDesk IQ, one payment $79.99 $79.99 $79.99
+Try your own numbers
+Monthly fee you pay now ($)
+Years
+Monthly plan over 3 years $1,440
+ClearDesk IQ, one payment $79.99
+Difference $1,360.01
+Runs in your browser. Nothing you type is stored or sent.
+Pricing questions
+How much does it cost?
+$79.99 USD, paid once on the Microsoft Store. There are no monthly fees and no subscription. The Store shows the final price, including any tax, at checkout.
+Can I install it on another PC?
+Your purchase belongs to the Microsoft account you used in the Microsoft Store. On the other PC, sign in to the Store with that account and install ClearDesk IQ. Records move with Backup and Restore, or by connecting the PCs as office and laptop.
+Do I need an account or an internet connection?
+No account is needed, and the app works offline. You need the internet to buy and download it from the Microsoft Store.
+What kind of software is ClearDesk IQ?
+ClearDesk IQ is a business money-and-time tool: a complete business management system for small businesses. It runs quotes, jobs, invoices, expenses, employee hours, profit and cash planning. For tax returns, payroll filings and a full ledger, keep using your accountant or payroll service, and give them the CSV export.
+Pay once. Run the business.
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/faq.html
+Home / FAQ
+Frequently asked questions
+Straight answers about ClearDesk IQ. For step-by-step help, see the help center .
+What kind of software is ClearDesk IQ?
+ClearDesk IQ is a business money-and-time tool: a complete business management system for small businesses. It runs quotes, jobs, invoices, expenses, employee hours, profit and cash planning. For tax returns, payroll filings and a full ledger, keep using your accountant or payroll service, and give them the CSV export.
+How much does it cost?
+$79.99 USD, paid once on the Microsoft Store. There are no monthly fees and no subscription. The Store shows the final price, including any tax, at checkout.
+What do I need to run it?
+A Windows 10 (version 2004 or later) or Windows 11 PC, 64-bit (x64). It does not run on Mac, phones, tablets or Windows on ARM.
+Do I need an account or an internet connection?
+No account is needed, and the app works offline. You need the internet to buy and download it from the Microsoft Store.
+Where are my records stored?
+On your own computer, in a records folder inside your Windows user folder. Uninstalling or reinstalling the app does not delete them. The Backup button saves one complete file, including job and expense photos, that you can keep on a USB drive or another folder.
+Can my office computer and laptops share records?
+Yes, on the same local network. One computer is the office host, and each trusted laptop joins with a pairing request. Laptops keep working offline and send their changes when they are back on the office network. Photos and receipts stay on the computer that added them.
+Can I bring my customer list from another program?
+Yes. Import a customer list or a price list from an Excel (.xlsx) or CSV file. Columns are matched for you, duplicates are recognized, and each import can be undone.
+What can I export?
+An Excel workbook of your records, CSV files (customers, invoices, payments and expenses), and PDFs of estimates, invoices, job reports and the Profit review.
+Does it run payroll or file taxes?
+No. It tracks employee hours and labor cost for each job. Use your payroll service for pay, deductions and filings, and your accountant for tax returns.
+Does it email invoices for me?
+ClearDesk IQ creates the PDF and you send it through your usual email. There is no automatic sending. You can print your own PayPal.me, Venmo, Square or Stripe payment link on invoices that have a balance.
+Is it only for contractors?
+ClearDesk IQ for contractors is built for contractors and trades. Any small business that works with quotes, jobs, invoices and staff hours can use it, with contractor wording on some screens. It does not include point-of-sale or inventory features.
+A Restaurant Edition for small restaurants is on the Microsoft Store. See the Restaurant Edition .
+Can I install it on another PC?
+Your purchase belongs to the Microsoft account you used in the Microsoft Store. On the other PC, sign in to the Store with that account and install ClearDesk IQ. Records move with Backup and Restore, or by connecting the PCs as office and laptop.
+How do I get help?
+The app includes 141 searchable help articles that work offline. The same articles are in the online help center . For anything else, open ClearDesk IQ in the Microsoft Store and choose Publisher support, or write to summitechconsulting@gmail.com .
+Is there a Mac or phone version?
+No. ClearDesk IQ is a Windows desktop app for PCs and laptops.
+Which edition is for me: Contractor or Restaurant?
+Choose the Contractor Edition if you run a trade or a service business that quotes jobs, tracks job costs, invoices customers and pays crew hours. Choose the Restaurant Edition if you run a food business with one location and need recipe costing, plate cost, food cost %, prime cost and vendor price alerts. Both are one payment of $79.99 on the Microsoft Store. See the Restaurant Edition .
+Can it track change orders?
+Yes. Each change order can carry its own budget, so extra work is visible against the original contract. Submitted extras appear in the billing checks, and the profit review lists billing gaps. See change orders in the help center.
+Does it handle subcontractors?
+Subcontractor is one of the cost categories on estimates and jobs, alongside materials, labor and equipment. Job costs are compared with the estimate by category.
+Can I record crew hours at overtime rates?
+Yes. Each employee can have regular and overtime rates. Hours are entered against a job or against company overhead. Draft hours have no financial effect until they are approved, and approved hours become the labor cost of the job. Past entries keep the rate that applied on that day.
+Does it handle retainage and progress billing?
+Yes. Invoices can be deposit, progress or final, by amount or by percent complete. Retainage, tax and due dates are supported, and the billing checks show milestones that have not been invoiced.
+Can I use it to price an estimate with overhead and a target margin?
+Yes. Estimates include overhead on costs, a target margin, tax on the lines you choose, a deposit and discounts. A minimum-profit floor stops a discount from removing the margin. The estimate can be turned into a PDF and, once accepted, into a job.
+Does it connect to my bank account?
+No. ClearDesk IQ does not connect to bank feeds. You enter payments and expenses yourself, and the cash activity updates from what you enter.
+Where is my data stored, and does it go to the cloud?
+Your records are saved on your own computer, not on our servers. There is no account to create. The Backup button saves one complete file, with job and expense photos, that you can keep on a USB drive or another folder. Internet is needed only to buy and download the app from the Microsoft Store.
+How do returns work?
+Purchases and returns are handled by the Microsoft Store under its own purchase policy. ClearDesk IQ does not add a separate return promise, so read the Store's current policy on the app page before you buy.
+Is there a monthly fee or a contract?
+No. The price is $79.99 once. There is no subscription, no contract to sign and nothing that renews. There is no subscription to cancel.
+Can I export my records for my accountant?
+Yes. Export an Excel workbook of your records, CSV files for customers, invoices, payments and expenses, and PDFs of estimates, invoices, job reports and the profit review. The app does not file taxes for you.
+Can I see how the app works before I buy it?
+Yes. The app includes a sample company with fictional data, so you can look at a finished job, a late invoice and the profit review before you enter any real records. The screens on this site show fictional example data.
+Does it run on a tablet or a phone?
+No. ClearDesk IQ is a Windows desktop app. It does not run on a phone, tablet, Mac or in a web browser. Laptops on your own network can join an office computer to share records, but each laptop is still a Windows PC.
+What is the profit review?
+A bonus feature that reads your saved records and explains what needs attention, with a next step for each flag. It lists losing jobs, invoices more than 30 days late, billing gaps and missing details, and you can save it as a PDF.
+Where can I read more about job costing, comparisons and trades?
+The guides cover job costing with no monthly fee , spreadsheets vs a job profit app and subscription field-service apps vs a one-time Windows app . Trade pages are for plumbers , electricians , painters , handymen , remodelers and landscapers .
+Could one app run the whole business?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/job-costing-app-no-monthly-fee.html
+Home / Job costing with no monthly fee
+A job costing app for small contractors with no monthly fee
+Quick answer. Job costing means recording each cost against its job and comparing the total with the estimate, so you see the final profit while the job is still open. ClearDesk IQ does this on your own Windows PC for $79.99 once, with no monthly fee and no contract.
+A job can be half spent and still on track, or a third spent and already over budget. Job costing shows which one it is while there is still time to change the price or the next change order.
+What job costing means for a small contractor
+Job costing is the habit of recording every cost against the job it belongs to: materials, crew hours, subcontractors, equipment rentals and the rest. Put those costs next to the estimate and you get two answers: what the job has cost so far, and where it will finish. The second answer is the one that protects your margin.
+The numbers a job costing app has to show
+Every open job needs a forecast, not just a running total. The example below shows why: the job is 82.5% spent, and the profit the estimate promised has already dropped by more than half.
+Forecast profit for an open job
+Forecast final cost = actual cost to date + cost still to come
+Forecast profit = contract value − forecast final cost
+Forecast margin % = forecast profit ÷ contract value × 100
+Example numbers (not customer data)
+Line Amount Contract value $3,000 Estimated cost (estimated profit $1,000, 33.3%) $2,000 Actual cost to date (82.5% of the estimate) $1,650 Cost still to come (forecast) $900 Forecast final cost ($1,650 + $900) $2,550 Forecast profit ($3,000 − $2,550), margin 15.0% $450
+That is the warning, while there is still time to change the price, the schedule or the next change order. A notebook total at the end of the job would show the $450 only after the work is done.
+What a job costing app has to do
+Record each cost once, against the right job or against company overhead.
+Compare the estimate with actual cost, category by category.
+Forecast the final cost, profit and margin for every open job.
+Give each change order its own budget, so extra work is visible.
+Show late invoices and finished work that has not been billed.
+How ClearDesk IQ does it
+The estimate is built line by line, with overhead, target margin, tax on the lines you choose, a deposit and discounts. A minimum-profit floor stops a discount from quietly removing the margin. When the customer accepts, the estimate becomes the job without retyping.
+Each cost is then entered once. An expense goes to the job or to overhead and can keep its receipt photo. Employee hours are recorded at regular and overtime rates, and only approved hours count toward labor cost. Each job shows estimate against actual by category, the forecast final cost, the forecast profit and margin, and a job PDF report. The features page has the full list, and create an estimate and record a change order show the steps.
+Screen from ClearDesk IQ with fictional sample data.
+Why "no monthly fee" matters for job costing
+A monthly fee is paid whether you run one job this month or ten. At $40 a month, 36 months comes to $1,440, about 18 times the $79.99 one-time price of ClearDesk IQ. The Microsoft Store shows the final price, including any tax, at checkout.
+There is no subscription to cancel and nothing that renews. Records can be exported to Excel or CSV at any time, so the data is never locked in.
+Checklist before you pick a job costing app
+Does it compare estimate with actual cost by category?
+Does a change order get its own budget, or does it disappear into the total?
+Does it show the forecast final cost for jobs that are still open?
+Where are the records kept, and can you export all of them?
+What is the total cost after three years, including every user and add-on?
+Is a job costing app right for you?
+If you finish a few jobs a year and a total at the end is enough, a notebook or a simple spreadsheet may do. The spreadsheet comparison shows when a sheet stops being enough. An app is the better fit if you quote often, invoice deposits and progress payments, and want to find losing jobs before the year ends.
+Test your own numbers first in the free job profitability calculator . It runs in your browser and stores nothing you type.
+Getting started
+Open the sample company inside the app first. It uses fictional data, so you can see a finished job, a late invoice and the profit review before you enter anything real. Then add your customers, a price book for the items you quote most, and your first real estimate.
+For the trade you work in, see the pages for plumbers , electricians , painters , handymen , remodelers and landscapers .
+Not included: bank feeds, tax filing, payroll, email sending, and Mac, phone or tablet versions. The FAQ lists every limit.
+Could one app run the whole business?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/spreadsheets-vs-job-profit-app.html
+Home / Spreadsheets vs a job profit app
+Spreadsheets vs a job profit app: when a spreadsheet is enough
+Quick answer. A spreadsheet is enough for a few jobs a year when one person maintains it. It breaks when the same cost is typed twice, a formula drifts, or a receipt never reaches the job tab. A job profit app keeps each cost in one place for $79.99 once, and exports back to Excel any time.
+A good spreadsheet can track a few jobs well. This page draws an honest line for when it stops being enough, with a worked example of how a sheet can overstate profit.
+When a spreadsheet is enough
+You finish only a handful of jobs a year and a total at the end answers your question.
+You already have a template that works, and one person maintains it without trouble.
+You need a layout that no app offers, or a file your accountant asks for by name.
+You do not invoice in stages, do not track change orders and do not pay a crew by the hour.
+Where spreadsheets break, with numbers
+Most sheets fail the same way. A cost lives on two tabs, or a receipt lands on a tab the job never reads. The job tab then shows a better profit than the job really made.
+Check your sheet in one minute
+Job profit = job price − every cost that belongs to the job
+Add up the cost on every tab and compare the total with the job tab
+If the two totals differ, one tab is wrong before you read any profit figure
+Example numbers (not customer data)
+Line Job tab Real figure Job price $2,000 $2,000 Materials in the estimate $1,200 $1,200 Supply-run receipt saved on another tab not counted $270 Materials total $1,200 $1,470 Profit (margin) $800 (40.0%) $530 (26.5%)
+The receipt was saved correctly. It just never reached the job, so the job tab reported $270 less cost than the job had.
+What a job profit app does differently
+ClearDesk IQ takes the estimate you accepted and turns it into the job, so the numbers are not typed again. Expenses and approved employee hours land on the job they belong to. Invoices come from the job, with deposits, progress billing and retainage. The profit review flags losing jobs, late invoices and unbilled work. The features page lists each part.
+Screen from ClearDesk IQ with fictional sample data.
+The trade-offs, stated plainly
+A spreadsheet is free to start and you may already know it well. ClearDesk IQ costs $79.99 once.
+A spreadsheet can do anything you can build. The app does a set list of things and does them consistently.
+ClearDesk IQ runs on Windows only and does not connect to bank feeds, so you still enter the amounts.
+A spreadsheet is easy to share by email. The app shares records between an office computer and laptops on your own network.
+Moving from a spreadsheet
+You do not have to retype your customer list. Import a customer list or price list from Excel (.xlsx) or CSV. Columns are matched for you, you see a live preview, problem rows are listed by row number, and each import can be undone. The help center has the steps.
+When your accountant wants a file, export an Excel workbook of your records, CSV files for customers, invoices, payments and expenses, or PDFs of estimates, invoices and job reports.
+Where a sheet is still the better tool
+A sheet is the better tool for a one-off analysis, such as a bid comparison across several suppliers, a loan schedule or a tax worksheet your accountant gave you. Keep those in a sheet. The app is for the running record of each job: costs as they happen, approved hours, invoices and the money still owed.
+A simple test
+Count how many times last month you fixed a formula, retyped a number or went looking for a receipt. More than once, and the time spent on the sheet already costs more than the one-time price. Zero, and the sheet is doing its job.
+You can test the numbers in your browser first with the job profitability calculator . It is free, requires no sign-up and stores nothing you type.
+Not included: bank feeds, tax filing, payroll, email sending, and Mac, phone or tablet versions. The FAQ lists every limit.
+Could one app run the whole business?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/subscription-field-service-vs-one-time-windows-app.html
+Home / Subscription vs one-time app
+Subscription field-service apps vs a one-time Windows app
+Quick answer. Monthly field-service software charges every month, often per user, and usually keeps your records on the vendor's servers. A one-time Windows app such as ClearDesk IQ costs $79.99 once and keeps records on your own computer, but it does not schedule crews or dispatch jobs. Compare the three-year total and where the data lives before you choose.
+Monthly field-service software and a one-time desktop app solve parts of the same problem. This page compares the cost over time and where your records live, without naming any other product.
+What the two kinds of software are
+Many field-service tools are web or phone apps billed every month. They are built around scheduling crews, dispatching jobs and sometimes customer portals. A one-time Windows app is installed on your own computer and is paid for once.
+Neither kind is right for every business. The question is which one fits the work you actually do and how you want to pay for it.
+Compare the cost over time
+Ask what the software costs after the first year, not what it costs today. Multiply the monthly fee by the number of users and by the months you expect to keep the tool. The table uses $40 a month, which is an example, not a quote from any vendor.
+Three-year cost of a monthly tool
+Monthly fee × users × 36 months, plus setup and add-on fees the vendor lists
+One-time price: $79.99, paid once, nothing renews
+Example numbers (not customer data)
+Monthly tool at $40 per user 1 year 3 years 1 user $480 $1,440 3 seats $1,440 $4,320 1 user, plus a $150 setup fee $630 $1,590
+Compare each figure with $79.99 once for ClearDesk IQ. The one-time price stays the same whether you run the numbers for one year or three.
+Where subscription tools are often stronger
+Scheduling crews and dispatching jobs from a phone or tablet, which a desktop app does not do.
+Customer portals and online payment pages built into the service.
+Access from any device with a browser, including when you are away from your own computer.
+Ongoing hosted updates and support from the vendor, if that is what you are paying for.
+Where a one-time Windows app is stronger
+The price is paid once. Nothing renews, so there is no subscription to cancel.
+Records are saved on your own computer, not on the vendor's servers. One-click Backup saves a complete file, with photos.
+It works offline and needs no account.
+Estimates, jobs, invoices, expenses, employee hours, the profit review and a 13-week cash plan sit in one app.
+Screen from ClearDesk IQ with fictional sample data.
+Questions to ask any vendor before you pay
+What will I pay in year two and year three, including every user and add-on?
+Where are my records stored, and can I export all of them in a usable file?
+Does the software work when the internet is down?
+Who can see my customer data, and where is it kept?
+What happens to my records if I stop paying?
+Deciding in one afternoon
+Take the three things your team does every week, for example quoting, invoicing and job costs. For each tool, write down whether it does that job, whether it needs a second product to do it, and what it costs over three years. A tool that covers the three with one bill is usually the simpler choice, even when a subscription looks cheaper on the first invoice.
+Then decide where the records should live. If the business cannot afford to lose its job history, a backup you control matters as much as the price. Ask the vendor how long your data stays after you cancel, and test an export before you commit.
+Where a one-time app fits
+A one-time app fits a small team where one office computer and a few laptops are enough, and where scheduling is handled another way. For a comparison with a spreadsheet, read spreadsheets vs a job profit app . For the job costing view, read job costing with no monthly fee .
+Not included: bank feeds, tax filing, payroll, email sending, and Mac, phone or tablet versions. The FAQ lists every limit.
+Could one app run the whole business?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/trades/plumbers.html
+Home / For contractors / Plumbers
+A job profit app for plumbers, with no monthly fee
+Built by a contractor, for contractors.
+Quick answer. Plumbers lose the most money on extra work that gets done and never billed. ClearDesk IQ records each extra as a change order with its own budget and flags it in the profit review until it is billed. Example numbers: a $2,400 water-heater job that absorbed $300 of unbilled extra work fell from 16.7% profit to 4.2%.
+Plumbing work creates extra jobs on site: a part that was not in the estimate, a fixture the customer asks to swap, a second visit. ClearDesk IQ records those extras as change orders and shows who still owes you.
+The plumbing pain point: the extras nobody bills
+A plumber quotes a repair, then finds the drain is worse than the camera showed. The customer agrees to a fix on the spot, and the part and the extra hour go into the truck. A week later the invoice matches the original quote, and the extra work is never billed.
+That gap is the most common leak in small plumbing jobs. The fix is a habit: record every extra as a change order, against its own budget, at the time it happens.
+Example numbers: a $2,400 water-heater replacement
+The quote covers the heater, fittings and 10 crew hours. On site, the drain fitting is corroded, so one valve and 2 more crew hours are needed. Crew hours are costed at $60 an hour, and the change order is billed at $75 an hour.
+Job margin
+Margin % = (price − total cost) ÷ price × 100
+Price includes every billed change order. Total cost includes every part and every approved crew hour.
+Example numbers (not customer data)
+Scenario Price Cost Profit Margin Quote as sold $2,400 $2,000 $400 16.7% Extra done, never billed $2,400 $2,300 $100 4.2% Extra billed as a change order $2,730 $2,300 $430 15.8%
+Quote cost: $1,400 parts and fittings + 10 hours × $60 = $2,000. Extra cost: $180 valve + 2 hours × $60 = $300. Change order price: $180 valve + 2 hours × $75 = $330, added to the $2,400 quote.
+How ClearDesk IQ handles change orders
+Each change order carries its own budget, so the extra part and labor show against the job. Submitted extras appear in the billing gaps list, and the profit review flags work that was done and has not been invoiced. The steps are in the change orders help article .
+A checklist for every plumbing job with an extra
+Write the change order before the extra work starts, not after the invoice.
+Enter each part with its receipt photo the same day.
+Approve the crew hours at the end of each week. Unapproved hours do not change the profit.
+Submit the change order and invoice it before the next visit.
+Read the profit review once a week for billing gaps.
+Screen from ClearDesk IQ with fictional sample data.
+Parts, labor and the day rate
+Parts are recorded as costs against the job, and each expense can keep its receipt photo. Labor is recorded as hours with regular and overtime rates. Only approved hours count toward the job, so a rough timesheet does not change the profit until it is checked. Past entries keep the rate that applied on that day.
+A service call as a job
+A service call is often a small job with a short life. Record it as a job with its parts and hours, or as company overhead if the van and tools are shared across many calls. The job report then shows the estimate, the actual cost and the profit, so a call that paid well is easy to spot and a call that lost money has a reason attached to it.
+Who owes you
+Deposit, progress and final invoices come from the job. Overdue invoices are sorted by age, so a 30-day-old balance is not hidden under newer ones. Each invoice can print your own PayPal.me, Venmo, Square or Stripe payment link while it has a balance. The invoices feature page shows the screens.
+Related pages
+For the full job costing view see job costing with no monthly fee . The free calculators run in your browser. Other trades: electricians , painters , handymen , remodelers and landscapers .
+Not included: bank feeds, tax filing, payroll, email sending, and Mac, phone or tablet versions. The FAQ lists every limit.
+Could one app run the whole business?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/trades/electricians.html
+Home / For contractors / Electricians
+A job profit app for electricians, with no monthly fee
+Built by a contractor, for contractors.
+Quick answer. Electrical jobs drift when materials and crew hours run past the estimate, and most electricians only see it on the final invoice. ClearDesk IQ compares estimate with actual by category while the job is still open. Example numbers: a $1,800 kitchen rough-in priced at 25.0% profit forecasts 10.8% once materials and labor run over.
+Electrical jobs mix materials that price up quickly, crew hours at different rates and a long tail of small service calls. ClearDesk IQ keeps material cost, hours and late invoices on one job view.
+The electrical pain point: materials and hours drift
+A rough-in quote can be right on wire and boxes and still lose money. A breaker, a second feed to a panel and an hour lost on a finicky circuit push the cost past the estimate. Most electricians only see it when the final invoice goes out.
+The fix is to compare estimate with actual during the job, category by category, while the rest of the work can still be re-priced.
+Example numbers: a $1,800 kitchen circuit rough-in
+The estimate covers wire, boxes, devices and a breaker, 14 crew hours at $55 an hour, and a $60 permit. The actual column shows what was recorded by the end of the job.
+Find the drift
+Difference by category = actual − estimate
+Forecast profit = price − (cost to date + cost still to come)
+Example numbers (not customer data)
+Category Estimate Actual Difference Materials $520 $610 +$90 Labor (14 h estimated, 17 h actual, at $55) $770 $935 +$165 Permit $60 $60 $0 Total cost $1,350 $1,605 +$255 Price $1,800 $1,800 — Profit (margin) $450 (25.0%) $195 (10.8%) −$255
+Forecast profit = price − total cost. Two categories explain the whole drift: $90 of materials and 3 extra labor hours.
+A rough-in and a service call are different jobs
+A service call is often a fixed visit with a short parts list, while a rough-in has wire, boxes, devices and several hours of labor across days. Keep them as separate estimates, so the profit on a short call is not hidden inside a large job.
+Use the estimate categories to match the bid to the work: materials for parts, labor for hours, subcontractor for a specialist, and equipment for lifts or tools rented for the job.
+Permit and inspection costs
+Permit fees, inspection fees and the cost of a return visit are job costs. Record each as an expense against the job, with the receipt photo. A permit that was not in the estimate becomes a change order if the customer agrees to pay for it.
+Screen from ClearDesk IQ with fictional sample data.
+Using the profit review on electrical work
+Open the profit review after each week of work and read the flags for open jobs first. A flag for a forecast loss is the cue to look at the materials and labor lines of that job, not to change the price on instinct. A flag for missing details usually means a receipt or an hour was not entered, and the fix is one entry.
+Keep the review as a weekly habit for the whole season. Electrical work with many small service calls produces the most missing receipts, so a short review each week catches them while the supply house still has the invoice.
+A weekly check on each open job
+Compare estimate and actual for materials first, then labor hours, then subcontractors.
+Enter every receipt against its job in the same week.
+Approve the crew hours so labor cost is current.
+Check the forecast profit for every open job.
+Decide on change orders while the work is still open.
+Who still owes you
+Invoices can be deposit, progress or final, by amount or by percent complete, with retainage, tax and due dates. Overdue invoices show the number of days late, and the profit review flags invoices more than 30 days late.
+Related pages
+For the full job costing view see job costing with no monthly fee . The free calculators run in your browser. Other trades: plumbers , painters , handymen , remodelers and landscapers .
+Not included: bank feeds, tax filing, payroll, email sending, and Mac, phone or tablet versions. The FAQ lists every limit.
+Could one app run the whole business?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/trades/painters.html
+Home / For contractors / Painters
+A job profit app for painters, with no monthly fee
+Built by a contractor, for contractors.
+Quick answer. Painting jobs lose margin on the coats, prep and touch-ups that were never priced. Record each extra as a change order with its own budget, and keep paint apart from labor. Example numbers: a $4,200 repaint that absorbs one unpriced ceiling coat drops from 24.3% profit to 16.2%, and a $430 change order brings it back to 24.0%.
+Painting jobs are won on the estimate and lost on the coats, the prep and the return visits nobody priced. ClearDesk IQ keeps estimate, progress billing and profit for each job on your PC.
+The painting pain point: prep and extra coats
+A repaint looks simple until the walls need patching, the trim needs a second coat, and the customer asks for the ceiling as well. Each change is small. Together they can turn a good price into a thin margin.
+A job profit app lets you record each change as a change order with its own budget, so the extra coat is visible at the time, not at the end.
+Example numbers: a $4,200 interior repaint
+The quote covers paint and supplies, and 60 crew hours at $45 an hour. The customer then asks for a ceiling coat that was not priced. The extra costs $70 of paint and 6 crew hours. Billed as a change order, it adds $430: $70 of paint plus 6 hours at a $60 billing rate.
+Margin on a paint job
+Margin % = (price − paint and supplies − labor) ÷ price × 100
+Keep paint and labor on separate lines, so you can see which one overran.
+Example numbers (not customer data)
+Scenario Price Cost Profit Margin Quote as sold $4,200 $3,180 $1,020 24.3% Ceiling coat done, never billed $4,200 $3,520 $680 16.2% Ceiling coat billed as a change order $4,630 $3,520 $1,110 24.0%
+Quote cost: $480 paint and supplies + 60 hours × $45 = $3,180. Extra cost: $70 paint + 6 hours × $45 = $340, so total cost is $3,520. Change order price: $70 + 6 hours × $60 = $430.
+Keeping paint and supplies apart from labor
+Paint is a material cost, and labor is hours on the crew. Keep the two apart in the job, so you can see whether a job lost money on the paint, on the time, or on both. A job that used more paint but finished on time needs a different fix from a job that took twice the hours.
+Record each paint purchase as an expense against the job, with the receipt photo. Leftover paint you keep for the next job can go to company overhead, so it does not distort the margin of the job it was bought for.
+Screen from ClearDesk IQ with fictional sample data.
+Estimates that carry the margin
+Build the estimate with paint, supplies, labor hours, overhead and a target margin. A minimum-profit floor keeps a discount from quietly removing the margin. Accepted estimates become jobs with no retyping, and each job tracks estimate against actual. Try the numbers with the job profitability calculator , which runs in your browser.
+Deposits and progress billing
+Many painting jobs take a deposit, then bill after prep and again after the final coat. Invoices can be deposit, progress and final, by amount or by percent complete, and payments can be recorded in full or in part. See invoices and getting paid .
+Building a price book for the work you quote often
+Most painters quote the same few jobs over and over: a room, a bedroom with a ceiling, a trim repaint. A price book stores those items, so each estimate starts from numbers you have already tested instead of from memory. Update it when your paint or labor costs change.
+A checklist for a repaint
+Walk the rooms with the customer and write down every extra coat or patch.
+Price each extra as its own change order before the work starts.
+Record paint purchases against the job with the receipt photo.
+Bill the deposit, the progress stage and the final balance from the job.
+Compare estimated and actual paint and labor when the job closes.
+Related pages
+For the full job costing view see job costing with no monthly fee . The free calculators run in your browser. Other trades: plumbers , electricians , handymen , remodelers and landscapers .
+Not included: bank feeds, tax filing, payroll, email sending, and Mac, phone or tablet versions. The FAQ lists every limit.
+Could one app run the whole business?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/trades/handymen.html
+Home / For contractors / Handymen
+A job profit app for handymen, with no monthly fee
+Built by a contractor, for contractors.
+Quick answer. A handyman's small jobs lose money through receipts that are never entered and return visits that are never billed. ClearDesk IQ records each receipt and each hour against its job, so every small job's profit is readable. Example numbers: a $380 fence repair shows 38.4% profit when its return visit is missing, and 16.8% once the visit and parts are entered.
+Handyman work is many small jobs: a door, a fixture, a fence board, a list of fixes from one call. ClearDesk IQ tracks each small job, its receipts and its money owed, without a monthly bill for every small job.
+The handyman pain point: many small jobs
+A handyman can finish fifteen jobs in a month and still not know which three lost money. The parts run to the hardware store, the time spent finding the right screw, and the trip back for one more fix all sit in a pocket or a shoebox.
+The answer is to record each small job, its expenses and its hours, so the profit of each job is a number you can read.
+Example numbers: a $380 fence repair with a return visit
+The first visit is 4 hours of labor and $74 of boards and screws. A part was missing, so a return visit takes 1.5 hours and $22 of parts. Labor is costed at $40 an hour.
+Profit on a small job
+Profit % = (quote − every recorded job cost) ÷ quote × 100
+Example numbers (not customer data)
+Scenario Recorded cost Profit Margin Return visit and second receipt entered $316 $64 16.8% Return visit never entered $234 $146 38.4%
+Full cost: $74 + 4 h × $40 = $234 on the first visit, plus 1.5 h × $40 = $60 and $22 of parts on the return visit, which is $316. Leaving out the return makes the job look 21.6 points better than it is.
+Receipts and return visits, job by job
+Record each hardware-store receipt as an expense against its job, with the receipt photo. Record a return visit as hours on the same job, or as a separate small job if the customer asked for a new fix. Expenses that belong to no job, such as the van or the phone, go to company overhead.
+Quick entries and the profit review
+The overview has quick entry for a customer, estimate, job, expense, invoice or employee time, so a small job can be recorded in the driveway. The profit review reads your saved records and flags losing jobs, invoices more than 30 days late, billing gaps and missing details, with a next step for each flag. See the profit review .
+Screen from ClearDesk IQ with fictional sample data.
+Small quotes, honest margins
+A 25 percent markup is not a 25 percent margin. On a $100 cost, a 25% markup gives a $125 price, and the margin is $25 ÷ $125, which is 20%. Check that with the markup vs margin calculator , then build the estimate in the app with overhead and a target margin.
+A simple end-of-week routine
+Enter the receipts still in your pocket against their jobs.
+Approve the hours for the week.
+Open the profit review and read the losing jobs first.
+Send any overdue invoice as a PDF you email yourself. The app does not send email.
+Set a minimum charge for small jobs, so drive and setup time is covered.
+Keeping the drive log honest
+A handyman who drives between many small jobs can record the drive time as part of the job hours, or as company overhead for the van. Pick one rule and use it every week. A rule that changes from job to job makes the profit of each small job impossible to compare.
+Who still owes you
+Invoices are created as PDFs and tracked until they are paid. Overdue invoices are sorted by age, so a small balance from six weeks ago does not get lost. The app does not send email, so you send the PDF through your usual email.
+Related pages
+For the full job costing view see job costing with no monthly fee . The free calculators run in your browser. Other trades: plumbers , electricians , painters , remodelers and landscapers .
+Not included: bank feeds, tax filing, payroll, email sending, and Mac, phone or tablet versions. The FAQ lists every limit.
+Could one app run the whole business?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/trades/remodelers.html
+Home / For contractors / Remodelers
+A job profit app for remodelers, with no monthly fee
+Built by a contractor, for contractors.
+Quick answer. A remodeling job changes through change orders, subcontractor bills and retainage, so the contract value on the signing day is not the job's real position. ClearDesk IQ keeps contract value, change orders, budget by category and retainage on one job view. Example numbers: a $48,000 kitchen remodel forecasts 8.1% profit until a $3,600 change order is recorded, then 14.5%.
+Remodeling runs on change orders, progress billing, retainage and subcontractors. ClearDesk IQ keeps the contract value, the change orders, the budget by category and the cash on one job view.
+The remodeling pain point: a job that changes every week
+A kitchen remodel can start with one contract and end with six change orders, a subcontractor who billed for a day that was not on the schedule, and a retainage balance nobody has tracked since spring. A remodeler needs to see the job as it is now, not as it was on the day of the contract.
+Example numbers: a $48,000 kitchen remodel
+The estimate has materials, labor, a subcontractor and equipment. Partway through, the customer adds cabinets that cost $2,700 and agrees to pay $3,600 for them. The subcontractor bill also comes in $1,400 over its budget.
+Forecast profit and what is due now
+Forecast profit = contract value, including approved change orders − forecast final cost
+Due now on a progress invoice = invoice amount − retainage held
+Example numbers (not customer data)
+Line Amount Note Contract value $48,000 before change orders Estimate: materials $16,000, labor $14,000, subcontractor $9,000, equipment $1,000 $40,000 cost estimated profit $8,000 (16.7%) Forecast profit without the change order $3,900 (8.1%) $48,000 price − $44,100 cost ($40,000 + $2,700 cabinets + $1,400 over on the subcontractor); $3,600 not billed Change order recorded +$3,600 cost of $2,700 already counted Forecast profit with the change order $7,500 (14.5%) $51,600 price − $44,100 cost Progress invoice of $20,000 with 10% retainage $18,000 due now $2,000 retainage still held Subcontractor bill against its $9,000 budget $10,400 $1,400 over budget
+Change orders with their own budget
+Each change order carries its own budget, so extra cabinets and extra plumbing show against the original contract. Submitted extras appear in the billing gaps list. The steps are in the change orders help article .
+Subcontractors against the budget
+A subcontractor bill is compared with the budget for its category as it arrives, not at the end of the job. Enter the bill against the job, attach the invoice as a receipt photo, and mark it paid or unpaid, so the job cost shows the right amount.
+Progress billing and retainage
+Invoices can be deposit, progress and final, by amount or by percent complete. Retainage is an invoice setting, and the overview lists retainage still held. Tax and due dates are set on each invoice.
+Screen from ClearDesk IQ with fictional sample data.
+Closing out a remodel
+Before the final invoice goes out, check the change orders still waiting for approval, the subcontractor bills not yet entered, and the retainage still held on the job. A job closed with an open change order or a missing sub bill shows a profit that is not final.
+Keep the closed job in the register. Its estimate, change orders and final cost stay together, so the next bid for a similar kitchen starts from what the work really cost. Write the final invoice date beside the job too, so a late payment can be traced to the month it happened.
+A monthly review for a remodeling company
+Read each open job against its contract: estimate against actual cost by category.
+List the change orders still waiting for approval.
+Check the retainage still held on each job.
+Look at invoices past due, oldest first.
+Update the 13-week cash plan, which is a manual forecast, with the receipts and payments you expect, then test a late payment.
+Related pages
+For the full job costing view see job costing with no monthly fee . The free calculators run in your browser. Other trades: plumbers , electricians , painters , handymen and landscapers .
+Not included: bank feeds, tax filing, payroll, email sending, and Mac, phone or tablet versions. The FAQ lists every limit.
+Could one app run the whole business?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/trades/landscapers.html
+Home / For contractors / Landscapers
+A job profit app for landscapers, with no monthly fee
+Built by a contractor, for contractors.
+Quick answer. A landscaper can be profitable on paper and still run short of cash between installs. The 13-week cash plan sets opening cash, a minimum cash buffer and the receipts and payments you expect each week. Example numbers: $9,000 of opening cash falls to $2,800 in week 2 with no incoming payment, and a $3,000 payment that arrives that week keeps it at $5,800.
+Landscaping income is seasonal, crew hours peak in spring and fall, and equipment and fuel are paid in advance. ClearDesk IQ puts job profit and the 13-week cash plan in one Windows app.
+The landscaping pain point: cash that moves with the season
+A landscaper can have a strong spring and a slow midsummer, and still run short in the weeks between a big install and the next payment. Crew wages, fuel, plants and equipment payments do not wait for the customer.
+The useful question is not only whether jobs make money, but when the cash will be there to cover the crew.
+Example numbers: a 13-week cash plan, two weeks shown
+Opening cash is $9,000 and the minimum cash buffer is $5,000. Crew payroll is $3,200 a week, and fuel and plants cost $900 a week. The plan is manual: you enter each week's receipts and payments.
+Weekly cash
+Closing cash = opening cash + receipts − payments
+Compare each week's closing cash with the minimum buffer
+Example numbers (not customer data)
+Week Receipts Payments Closing cash Against $5,000 buffer 1 $2,000 $4,100 $6,900 $1,900 above 2, no payment in $0 $4,100 $2,800 $2,200 below 2, with a $3,000 progress payment in $3,000 $4,100 $5,800 $800 above
+Week 1: $9,000 + $2,000 − $4,100 = $6,900. Week 2 with no payment: $6,900 − $4,100 = $2,800. Week 2 with the payment: $6,900 + $3,000 − $4,100 = $5,800.
+Set the buffer to your slow week
+Set the buffer to cover one slow week of payroll and fuel, not to a round number. Enter a lower-receipts scenario too: the stressed forecast shows what happens if the receipts you expect fall short by the percentage you choose. The plan shows a First buffer shortfall date when projected cash falls below the buffer, so the week to act is on one screen. The cash plan help article shows the steps.
+Screen from ClearDesk IQ with fictional sample data.
+Jobs by season
+Tag each job with its season in its name, then compare the forecast profit and margin of the spring installs with the fall cleanups at the end of the year. The job view and the estimate against actual show where the hours went. That comparison tells you which kind of work to bid more of next year, and which kind needs a higher price.
+Crew hours for a seasonal team
+Add each new worker with regular and overtime rates, and approve hours each week. A rate change does not rewrite past entries, which keep the rate that applied on that day. Draft hours have no financial effect until they are approved.
+Reviewing the season at year end
+At the end of the year, compare each season with the one before. Read the forecast profit and margin for the spring installs, the fall cleanups and any maintenance work, and build next season's price book from the jobs that made money. A job that closed at a loss shows which hours or materials to watch first.
+Keep the 13-week cash plan for the same weeks the next year. Compare the receipts you expected with what came in, so next year's plan starts from real numbers instead of hopes. Use the same period type and the same units each year, so the comparison is fair.
+Invoices for seasonal work
+Deposit and progress invoices suit larger installs, and each can print your own payment link while a balance is open. Overdue invoices are sorted by age, so a balance from the summer does not disappear by fall. To price an extra before you write it up, use the change order pricing calculator in your browser.
+Related pages
+For the full job costing view see job costing with no monthly fee . The free calculators run in your browser. Other trades: plumbers , electricians , painters , handymen and remodelers .
+Not included: bank feeds, tax filing, payroll, email sending, and Mac, phone or tablet versions. The FAQ lists every limit.
+Could one app run the whole business?
+Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
+Get it on the Microsoft Store See all features
+$79.99 One payment. No monthly fees.
+Windows 10 (version 2004 or later) or Windows 11
+No account needed. Works offline.
+No contract to sign. Nothing renews. Export any time.
+Sold and installed through the Microsoft Store

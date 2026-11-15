@@ -413,3 +413,22 @@ select{min-height:48px;padding:10px 12px;border:1px solid #c9d4de;border-radius:
   .calc input, .calc select { border: 1px solid #666 !important; }
   a { color: #000 !important; text-decoration: none !important; }
 }
+
+/* GEO article blocks (2026-11-14 round 2): quick answer, example numbers, formula box, screenshot, limits line */
+.quick-answer{margin:18px 0 0;padding:14px 16px;background:#f3f8f7;border-left:4px solid var(--teal, #0f766e);border-radius:var(--radius, 8px);font-size:1.02rem;max-width:720px}
+.credential{margin:10px 0 0;font-weight:700;color:var(--navy, #0b2540)}
+.example-box{margin:22px 0;padding:16px;background:#fff;border:1px solid var(--line, #d7dde4);border-radius:var(--radius, 8px)}
+.example-label{margin:0 0 10px;font-weight:700;color:var(--navy, #0b2540)}
+.table-wrap{overflow-x:auto;-webkit-overflow-scrolling:touch}
+.geo-table{width:100%;border-collapse:collapse;font-size:.95rem}
+.geo-table th,.geo-table td{padding:8px 10px;border-bottom:1px solid var(--line, #d7dde4);text-align:left;vertical-align:top}
+.geo-table th{font-size:.85rem;text-transform:uppercase;letter-spacing:.03em;color:var(--muted, #4b5563)}
+.geo-table td:nth-child(n+2){white-space:normal}
+.example-note{margin:12px 0 0;font-size:.95rem}
+.formula-box{margin:20px 0;padding:14px 16px;border:2px solid var(--navy, #0b2540);border-radius:var(--radius, 8px);background:#fafbfc}
+.formula-title{margin:0 0 8px;font-weight:700;color:var(--navy, #0b2540)}
+.formula-box p{margin:6px 0}
+.geo-shot{margin:24px 0}
+.geo-shot img{display:block;width:100%;height:auto;border:1px solid var(--line, #d7dde4);border-radius:var(--radius, 8px)}
+.geo-shot figcaption{font-size:.88rem;color:var(--muted, #4b5563);margin-top:6px}
+.geo-limits{margin-top:28px;font-size:.92rem;color:var(--muted, #4b5563)}

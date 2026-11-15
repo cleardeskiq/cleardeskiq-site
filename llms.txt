@@ -1,0 +1,59 @@
+# ClearDesk IQ
+
+> ClearDesk IQ is a Windows desktop business money-and-time tool for small businesses. It runs quotes and estimates, jobs with real profit, invoices and payments, expenses with receipt photos, employee hours with labor cost, a profit-leak detector and a 13-week cash plan. One payment of $79.99 on the Microsoft Store, no monthly fees. Records stay on the user's own computer, the app works offline, and records export to Excel or CSV.
+
+## Key facts
+
+- Product: ClearDesk IQ, a Windows desktop app. Windows 10 (version 2004 or later) or Windows 11, 64-bit (x64).
+- Price: $79.99 USD, paid once on the Microsoft Store. No subscription, no contract, nothing renews. The Store shows the final price, including tax, at checkout.
+- Editions: Contractor Edition for trades and service contractors (Microsoft Store product 9PL41B197M7R). Restaurant Edition for one restaurant location (Microsoft Store product 9PFG9FDW352B).
+- Where records live: on the user's computer. No account is needed. The app works offline. Internet is needed only to buy and download it from the Microsoft Store.
+- Export: an Excel workbook, CSV files (customers, invoices, payments, expenses), and PDFs of estimates, invoices, job reports and the profit review.
+- Import: customer lists and price lists from Excel (.xlsx) or CSV, with a live preview and undo for each import.
+- Help: 141 searchable help articles inside the app, which work offline, and the same articles online at the help center.
+- Not included: tax filing, payroll, bank feeds, sending email for the user, point-of-sale, and any Mac, phone, tablet or web version. The Contractor Edition has no inventory features; the Restaurant Edition has inventory counts.
+- Support: summitechconsulting@gmail.com
+
+## Contractor Edition: pages
+
+- [For contractors](https://cleardeskiq.com/contractors/): what the Contractor Edition does and its Store listing.
+- [Job costing app with no monthly fee](https://cleardeskiq.com/job-costing-app-no-monthly-fee.html): how estimate against actual cost, forecast profit and change orders work, and what the one-time price means.
+- [Spreadsheets vs a job profit app](https://cleardeskiq.com/spreadsheets-vs-job-profit-app.html): when a spreadsheet is enough and where it breaks.
+- [Subscription field-service apps vs a one-time Windows app](https://cleardeskiq.com/subscription-field-service-vs-one-time-windows-app.html): a category comparison by cost over time, record location and offline use.
+- [Plumbers](https://cleardeskiq.com/trades/plumbers.html): change orders and extra work on site.
+- [Electricians](https://cleardeskiq.com/trades/electricians.html): material costs, crew hours and estimate against actual.
+- [Painters](https://cleardeskiq.com/trades/painters.html): prep and extra coats, deposits and progress billing.
+- [Handymen](https://cleardeskiq.com/trades/handymen.html): many small jobs, receipts and the profit review.
+- [Remodelers](https://cleardeskiq.com/trades/remodelers.html): change orders, retainage and subcontractor costs.
+- [Landscapers](https://cleardeskiq.com/trades/landscapers.html): seasonal cash and the 13-week cash plan.
+- [Features](https://cleardeskiq.com/features.html): every feature and what the app does not do.
+- [Pricing](https://cleardeskiq.com/pricing.html): the one-time price and comparison.
+
+## Restaurant Edition: pages
+
+- [For restaurants](https://cleardeskiq.com/restaurants/): recipe and plate cost, food cost %, prime cost, vendor price alerts and inventory for one location.
+
+## Free calculators (run in the browser, nothing stored)
+
+- [All calculators](https://cleardeskiq.com/calculators/index.html): the full list of free tools.
+- [Job profitability calculator](https://cleardeskiq.com/job-profitability-calculator.html): job price, cost, profit and margin.
+- [Estimate vs actual job cost calculator](https://cleardeskiq.com/estimate-vs-actual-job-profit-calculator.html): compares an estimate with the real cost.
+- [Change order pricing calculator](https://cleardeskiq.com/change-order-price-calculator.html): prices an extra.
+- [Contractor hourly rate calculator](https://cleardeskiq.com/contractor-hourly-rate-calculator.html): the rate a job needs.
+- [Markup vs margin calculator](https://cleardeskiq.com/markup-vs-margin-calculator.html): converts markup and margin both ways.
+- [Food cost per plate calculator](https://cleardeskiq.com/food-cost-calculator.html): plate cost and food cost %.
+- [Prime cost calculator](https://cleardeskiq.com/prime-cost-calculator.html): food cost plus labor, against sales.
+- [Menu price calculator](https://cleardeskiq.com/menu-price-calculator.html): menu price for a target food cost.
+- [Food truck break-even calculator](https://cleardeskiq.com/food-truck-break-even-calculator.html): sales needed to cover costs.
+
+## Help and questions
+
+- [FAQ](https://cleardeskiq.com/faq.html): 29 questions on price, Windows requirements, records, imports, exports and limits.
+- [Help center](https://cleardeskiq.com/help/index.html): steps, checks and help codes for the app.
+- [Who it's for](https://cleardeskiq.com/who-its-for.html): the kinds of business the app fits.
+- [Download](https://cleardeskiq.com/download.html): requirements and the Microsoft Store links.
+
+## Optional
+
+- [Full plain-text content](https://cleardeskiq.com/llms-full.txt): the text of the main pages, for language models that need more detail.
+- [Privacy](https://cleardeskiq.com/privacy.html) and [Terms](https://cleardeskiq.com/terms.html).
