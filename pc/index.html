@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Get ClearDesk IQ on your PC</title>
+<meta name="description" content="ClearDesk IQ is a Windows PC app. Free trial from the Microsoft Store.">
+<meta name="robots" content="noindex">
+<style>
+body{margin:0;font:17px/1.5 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;background:#f5f8fa;color:#13263a}
+main{max-width:460px;margin:0 auto;padding:28px 20px}
+h1{font-size:26px;line-height:1.2;margin:0 0 8px;color:#10273f}
+p{margin:0 0 16px;color:#3c4f63}
+.b{display:block;text-align:center;padding:15px;border-radius:12px;font-weight:700;text-decoration:none;margin:0 0 10px;border:0;width:100%;box-sizing:border-box;font-size:17px;cursor:pointer;font-family:inherit}
+.m{background:#43e5c1;color:#10273f}.a{background:#fff;color:#10273f;border:1px solid #dde5ec}
+.u{font-size:22px;font-weight:800;color:#10273f;background:#fff;border:2px dashed #43e5c1;border-radius:12px;padding:12px;text-align:center;margin:6px 0 18px}
+small{color:#52647a}
+</style></head><body><main id="m">
+<h1>ClearDesk IQ installs on a Windows PC</h1>
+<p id="lead">Opening the Microsoft Store...</p>
+</main>
+<script>
+(function(){
+var store="https://apps.microsoft.com/detail/9PL41B197M7R?cid=web-pc";
+var ua=navigator.userAgent||"";
+var phone=/Android|iPhone|iPad|iPod|Mobile|Silk|Kindle/i.test(ua)||(navigator.maxTouchPoints>1&&/Macintosh/.test(ua));
+if(!phone){location.replace(store);return;}
+var link="https://apps.microsoft.com/detail/9PL41B197M7R?cid=phone-pc";
+var sub=encodeURIComponent("ClearDesk IQ - open on my Windows PC");
+var body=encodeURIComponent("Open this on your Windows PC to start the free trial:\n"+link+"\n");
+var sms=(/iPhone|iPad|iPod|Macintosh/i.test(ua)?"sms:&body=":"sms:?body=")+encodeURIComponent("ClearDesk IQ, open on your PC: "+link);
+document.getElementById("m").innerHTML=
+'<h1>ClearDesk IQ installs on a Windows PC</h1>'+
+'<p>Phones can\'t install it. On your computer, type this:</p>'+
+'<div class="u">cleardeskiq.com/pc</div>'+
+'<p>Or send yourself the link now:</p>'+
+'<a class="b m" href="mailto:?subject='+sub+'&body='+body+'">Email me the link</a>'+
+'<a class="b a" href="'+sms+'">Text me the link</a>'+
+'<button class="b a" id="c" type="button">Copy the link</button>'+
+'<p id="ok" style="text-align:center;color:#0a7562;font-weight:600;min-height:20px"></p>'+
+'<small>Free trial from the Microsoft Store. Windows 10 or 11.</small>';
+document.getElementById("c").onclick=function(){var ok=document.getElementById("ok");
+ if(navigator.clipboard){navigator.clipboard.writeText(link).then(function(){ok.textContent="Link copied.";},function(){prompt("Copy this link:",link);});}else{prompt("Copy this link:",link);}};
+})();
+</script></body></html>
