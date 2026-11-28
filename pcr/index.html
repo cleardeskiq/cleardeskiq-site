@@ -10,7 +10,11 @@ h1{font-size:26px;line-height:1.2;margin:0 0 8px;color:#10273f}
 p{margin:0 0 16px;color:#3c4f63}
 .b{display:block;text-align:center;padding:15px;border-radius:12px;font-weight:700;text-decoration:none;margin:0 0 10px;border:0;width:100%;box-sizing:border-box;font-size:17px;cursor:pointer;font-family:inherit}
 .m{background:#43e5c1;color:#10273f}.a{background:#fff;color:#10273f;border:1px solid #dde5ec}
+.m:disabled{opacity:.6}
 .u{font-size:22px;font-weight:800;color:#10273f;background:#fff;border:2px dashed #43e5c1;border-radius:12px;padding:12px;text-align:center;margin:6px 0 18px}
+.e{display:block;width:100%;box-sizing:border-box;padding:14px;font-size:17px;border:1px solid #c9d5df;border-radius:12px;margin:0 0 10px;font-family:inherit}
+.hp{position:absolute;left:-5000px;width:1px;height:1px;overflow:hidden}
+.or{text-align:center;color:#6b7c8f;font-size:15px;margin:14px 0 10px}
 small{color:#52647a}
 </style></head><body><main id="m">
 <h1>ClearDesk IQ Restaurant installs on a Windows PC</h1>
@@ -23,20 +27,38 @@ var ua=navigator.userAgent||"";
 var phone=/Android|iPhone|iPad|iPod|Mobile|Silk|Kindle/i.test(ua)||(navigator.maxTouchPoints>1&&/Macintosh/.test(ua));
 if(!phone){location.replace(store);return;}
 var link="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=phone-pcr";
-var sub=encodeURIComponent("ClearDesk IQ Restaurant - open on my Windows PC");
-var body=encodeURIComponent("Open this on your Windows PC to start the free trial:\n"+link+"\n");
+var mailLink="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=email-pcr";
 var sms=(/iPhone|iPad|iPod|Macintosh/i.test(ua)?"sms:&body=":"sms:?body=")+encodeURIComponent("ClearDesk IQ Restaurant, open on your PC: "+link);
 document.getElementById("m").innerHTML=
 '<h1>ClearDesk IQ Restaurant installs on a Windows PC</h1>'+
-'<p>Phones can\'t install it. On your computer, type this:</p>'+
+'<p>Phones can\'t install it. Get the link in your email and open it on your computer.</p>'+
+'<form id="f" novalidate>'+
+'<input class="e" id="em" type="email" inputmode="email" autocomplete="email" placeholder="Your email" required>'+
+'<div class="hp" aria-hidden="true"><input id="hp" tabindex="-1" autocomplete="off"></div>'+
+'<button class="b m" id="sb" type="submit">Email me the link</button>'+
+'</form>'+
+'<p id="ok" style="text-align:center;color:#0a7562;font-weight:600;min-height:20px"></p>'+
+'<div class="or">or on your computer, type</div>'+
 '<div class="u">cleardeskiq.com/pcr</div>'+
-'<p>Or send yourself the link now:</p>'+
-'<a class="b m" href="mailto:?subject='+sub+'&body='+body+'">Email me the link</a>'+
 '<a class="b a" href="'+sms+'">Text me the link</a>'+
 '<button class="b a" id="c" type="button">Copy the link</button>'+
-'<p id="ok" style="text-align:center;color:#0a7562;font-weight:600;min-height:20px"></p>'+
 '<small>Free trial from the Microsoft Store. Windows 10 or 11.</small>';
-document.getElementById("c").onclick=function(){var ok=document.getElementById("ok");
- if(navigator.clipboard){navigator.clipboard.writeText(link).then(function(){ok.textContent="Link copied.";},function(){prompt("Copy this link:",link);});}else{prompt("Copy this link:",link);}};
+var ok=document.getElementById("ok");
+document.getElementById("c").onclick=function(){
+ if(navigator.clipboard){navigator.clipboard.writeText(link).then(function(){ok.style.color="#0a7562";ok.textContent="Link copied.";},function(){prompt("Copy this link:",link);});}else{prompt("Copy this link:",link);}};
+var sent=0;
+document.getElementById("f").onsubmit=function(ev){
+ ev.preventDefault();
+ var em=document.getElementById("em").value.trim(), sb=document.getElementById("sb");
+ if(document.getElementById("hp").value){return;}
+ if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(em)){ok.style.color="#b3261e";ok.textContent="Please check the email address.";return;}
+ if(sent>=2){ok.style.color="#b3261e";ok.textContent="Already sent. Check your inbox (and spam).";return;}
+ sb.disabled=true;sb.textContent="Sending...";
+ fetch("https://api.emailjs.com/api/v1.0/email/send",{method:"POST",headers:{"Content-Type":"application/json"},
+  body:JSON.stringify({service_id:"service_63tv5yn",template_id:"template_skidrxp",user_id:"wUxOsBHEzAOqSyB4V",
+   template_params:{to_email:em,edition:"ClearDesk IQ Restaurant",link:mailLink,short:"cleardeskiq.com/pcr"}})})
+ .then(function(r){if(!r.ok)throw 0;sent++;ok.style.color="#0a7562";ok.textContent="Sent! Open that email on your PC.";sb.textContent="Sent";})
+ .catch(function(){sb.disabled=false;sb.textContent="Email me the link";ok.style.color="#b3261e";ok.textContent="Couldn't send. Use Text or Copy below.";});
+};
 })();
 </script></body></html>
