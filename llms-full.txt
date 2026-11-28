@@ -92,7 +92,7 @@ It does not send payment reminders or take card payments.
 Who is behind ClearDesk IQ
 ClearDesk IQ is made and supported by the ClearDesk IQ team. It is sold and installed through the Microsoft Store.
 Your records stay on your own computer. We do not hold a copy.
-Questions and support: summitechconsulting@gmail.com
+Questions and support: cleardeskiq@outlook.com
 Read our Privacy and Terms pages.
 Questions
 Questions people ask first
@@ -247,7 +247,7 @@ No phone, tablet, Mac or web version. It is a Windows desktop app.
 Who is behind ClearDesk IQ
 ClearDesk IQ is made and supported by the ClearDesk IQ team. It is sold and installed through the Microsoft Store.
 Your records stay on your own computer. We do not hold a copy.
-Questions and support: summitechconsulting@gmail.com
+Questions and support: cleardeskiq@outlook.com
 Read our Privacy and Terms pages.
 Would you know each job's profit today?
 Quotes, jobs, invoices, expenses, hours and profit in one Windows app. Your records stay on your computer.
@@ -530,7 +530,7 @@ A Restaurant Edition for small restaurants is on the Microsoft Store. See the Re
 Can I install it on another PC?
 Your purchase belongs to the Microsoft account you used in the Microsoft Store. On the other PC, sign in to the Store with that account and install ClearDesk IQ. Records move with Backup and Restore, or by connecting the PCs as office and laptop.
 How do I get help?
-The app includes 141 searchable help articles that work offline. The same articles are in the online help center . For anything else, open ClearDesk IQ in the Microsoft Store and choose Publisher support, or write to summitechconsulting@gmail.com .
+The app includes 141 searchable help articles that work offline. The same articles are in the online help center . For anything else, open ClearDesk IQ in the Microsoft Store and choose Publisher support, or write to cleardeskiq@outlook.com .
 Is there a Mac or phone version?
 No. ClearDesk IQ is a Windows desktop app for PCs and laptops.
 Which edition is for me: Contractor or Restaurant?

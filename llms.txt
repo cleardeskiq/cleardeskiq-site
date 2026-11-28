@@ -12,7 +12,7 @@
 - Import: customer lists and price lists from Excel (.xlsx) or CSV, with a live preview and undo for each import.
 - Help: 141 searchable help articles inside the app, which work offline, and the same articles online at the help center.
 - Not included: tax filing, payroll, bank feeds, sending email for the user, point-of-sale, and any Mac, phone, tablet or web version. The Contractor Edition has no inventory features; the Restaurant Edition has inventory counts.
-- Support: summitechconsulting@gmail.com
+- Support: cleardeskiq@outlook.com
 
 ## Contractor Edition: pages
 
