@@ -82,3 +82,41 @@
     open(a.getAttribute("href"));
   }, true);
 })();
+
+/* Black Friday price display (Microsoft Store sale, read from the Store catalog 11-28: $49.99, regular $79.99,
+   ends 2026-12-02 23:59:59 UTC). Before that moment, "$79.99" on the page shows as struck-through $79.99 + $49.99
+   and a sale strip appears at the top. After it, nothing runs and the page shows $79.99 again. */
+(function () {
+  var END = Date.parse("2026-12-02T23:59:59Z");
+  if (!(Date.now() < END)) return;
+  function run() {
+    if (!document.body || document.getElementById("cd-sale-strip")) return;
+    var st = document.createElement("style");
+    st.textContent = "#cd-sale-strip{background:#10273f;color:#fff;text-align:center;padding:10px 16px;font:700 16px/1.35 system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}" +
+      "#cd-sale-strip b{color:#43e5c1}.cd-was{text-decoration:line-through;opacity:.7;font-weight:400}.cd-now{font-weight:800}";
+    document.head.appendChild(st);
+    var strip = document.createElement("div");
+    strip.id = "cd-sale-strip";
+    strip.innerHTML = "Black Friday sale: <b>$49.99</b> <span class=\"cd-was\">$79.99</span> on the Microsoft Store. Ends Dec 2.";
+    document.body.insertBefore(strip, document.body.firstChild);
+    var walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, null);
+    var nodes = [], n;
+    while ((n = walker.nextNode())) {
+      if (n.nodeValue.indexOf("$79.99") !== -1 && !n.parentNode.closest("script,style,#cd-sale-strip,.cd-was")) nodes.push(n);
+    }
+    nodes.forEach(function (t) {
+      var parts = t.nodeValue.split("$79.99");
+      var frag = document.createDocumentFragment();
+      parts.forEach(function (p, i) {
+        if (i > 0) {
+          var was = document.createElement("span"); was.className = "cd-was"; was.textContent = "$79.99";
+          var now = document.createElement("span"); now.className = "cd-now"; now.textContent = "$49.99";
+          frag.appendChild(was); frag.appendChild(document.createTextNode(" ")); frag.appendChild(now);
+        }
+        if (p) frag.appendChild(document.createTextNode(p));
+      });
+      t.parentNode.replaceChild(frag, t);
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", run); else run();
+})();
