@@ -102,7 +102,7 @@
       '<ol class="pch-steps"><li>On your PC, open the link (or type ' + short + ').</li>' +
       '<li>On the Microsoft Store page, click <b>Free trial</b>.</li>' +
       '<li>Open ' + name + ' from the Start menu.</li></ol>' +
-      '<p style="font-size:13px;margin:0 0 6px;text-align:center">Windows 10 or 11. $79.99 once after the trial, no monthly fee.</p>' +
+      '<p style="font-size:15px;font-weight:800;margin:0 0 4px;text-align:center;color:#10273f">NO SUBSCRIPTION. Pay $79.99 once, the software is yours to keep.</p><p style="font-size:13px;margin:0 0 6px;text-align:center">Free trial first. Windows 10 or 11.</p>' +
       '<a class="pch-anyway" href="' + href + '" rel="noopener">Open the Microsoft Store page anyway</a>' +
       "</div>";
     document.body.appendChild(back);
