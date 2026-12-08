@@ -141,8 +141,10 @@
         log("email-sent", ed);
       }).catch(function () {
         sb.disabled = false; sb.textContent = "Email me the link";
-        say("Couldn't send. Use Text or Copy below, or type " + short + " on your PC.", 1);
+        say("Opening your email app instead...");
         log("email-failed", ed);
+        location.href = "mailto:" + encodeURIComponent(em) + "?subject=" + encodeURIComponent(name + " link for your PC") +
+          "&body=" + encodeURIComponent("Open this on your Windows PC: " + mailLink + "  (or type " + short + ")");
       });
     });
   }

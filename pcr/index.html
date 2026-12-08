@@ -58,7 +58,7 @@ document.getElementById("f").onsubmit=function(ev){
   body:JSON.stringify({service_id:"service_63tv5yn",template_id:"template_skidrxp",user_id:"wUxOsBHEzAOqSyB4V",
    template_params:{to_email:em,edition:"ClearDesk IQ Restaurant",link:mailLink,short:"cleardeskiq.com/pcr"}})})
  .then(function(r){if(!r.ok)throw 0;sent++;ok.style.color="#0a7562";ok.textContent="Sent! Open that email on your PC.";sb.textContent="Sent";})
- .catch(function(){sb.disabled=false;sb.textContent="Email me the link";ok.style.color="#b3261e";ok.textContent="Couldn't send. Use Text or Copy below.";});
+ .catch(function(){sb.disabled=false;sb.textContent="Email me the link";ok.style.color="#b3261e";ok.textContent="Opening your email app instead...";location.href="mailto:"+encodeURIComponent(em)+"?subject="+encodeURIComponent("ClearDesk IQ link for your PC")+"&body="+encodeURIComponent("Open this on your Windows PC: "+mailLink);});
 };
 })();
 </script></body></html>
