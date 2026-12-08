@@ -18,6 +18,8 @@
 
 - [For contractors](https://cleardeskiq.com/contractors/): what the Contractor Edition does and its Store listing.
 - [Job costing app with no monthly fee](https://cleardeskiq.com/job-costing-app-no-monthly-fee.html): how estimate against actual cost, forecast profit and change orders work, and what the one-time price means.
+- [Contractor invoice app, one-time purchase](https://cleardeskiq.com/contractor-invoice-app-one-time-purchase.html): deposit, progress and final invoices tied to each job, payments and overdue list.
+- [Contractor estimate software, one-time purchase](https://cleardeskiq.com/contractor-estimate-software-one-time.html): estimate priced from job costs and a target margin, then a connected job when accepted.
 - [Spreadsheets vs a job profit app](https://cleardeskiq.com/spreadsheets-vs-job-profit-app.html): when a spreadsheet is enough and where it breaks.
 - [Subscription field-service apps vs a one-time Windows app](https://cleardeskiq.com/subscription-field-service-vs-one-time-windows-app.html): a category comparison by cost over time, record location and offline use.
 - [Plumbers](https://cleardeskiq.com/trades/plumbers.html): change orders and extra work on site.
@@ -48,7 +50,7 @@
 
 ## Help and questions
 
-- [FAQ](https://cleardeskiq.com/faq.html): 29 questions on price, Windows requirements, records, imports, exports and limits.
+- [FAQ](https://cleardeskiq.com/faq.html): 30 questions on price, Windows requirements, records, imports, exports and limits.
 - [Help center](https://cleardeskiq.com/help/index.html): steps, checks and help codes for the app.
 - [Who it's for](https://cleardeskiq.com/who-its-for.html): the kinds of business the app fits.
 - [Download](https://cleardeskiq.com/download.html): requirements and the Microsoft Store links.
