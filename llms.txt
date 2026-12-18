@@ -51,6 +51,7 @@
 ## Custom software
 
 - [Custom software for your business](https://cleardeskiq.com/custom-software.html): custom software for one small business (scheduling and dispatch, quotes, job tracking, inventory, customer request pages) from the team that makes ClearDesk IQ. Free written look at how the business works (questionnaire or screen recording, no calls), fixed written quote, build, test on real examples, handover. Founding-client price: Single-Workflow App $2,500 for agreements signed by January 31, 2027; from February 1, 2027 it starts at $3,500. 50% deposit, scope in writing, the client owns their data. Contact: cleardeskiq@outlook.com.
+- ClearDesk IQ Setup ($395 one-time, fixed scope, app sold separately): the team enters company details, tax and margin defaults and up to 75 records in total (ingredients, recipes and menu items, or customers and open jobs) from the client's files and delivers a ready workspace to restore, plus a short screen recording. 5 business days after complete intake. See https://cleardeskiq.com/custom-software.html#options.
 
 ## Help and questions
 
