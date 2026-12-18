@@ -5,7 +5,7 @@
 ## Key facts
 
 - Product: ClearDesk IQ, a Windows desktop app. Windows 10 (version 2004 or later) or Windows 11, 64-bit (x64).
-- Price: $79.99 USD, paid once on the Microsoft Store. No subscription, no contract, nothing renews. The Store shows the final price, including tax, at checkout.
+- Price: $79.99 USD, paid once on the Microsoft Store. No subscription. Pay once, it's yours to keep. No contract, nothing renews. The Store shows the final price, including tax, at checkout.
 - Editions: Contractor Edition for trades and service contractors (Microsoft Store product 9PL41B197M7R). Restaurant Edition for one restaurant location (Microsoft Store product 9PFG9FDW352B).
 - Where records live: on the user's computer. No account is needed. The app works offline. Internet is needed only to buy and download it from the Microsoft Store.
 - Export: an Excel workbook, CSV files (customers, invoices, payments, expenses), and PDFs of estimates, invoices, job reports and the profit review.
@@ -47,6 +47,10 @@
 - [Prime cost calculator](https://cleardeskiq.com/prime-cost-calculator.html): food cost plus labor, against sales.
 - [Menu price calculator](https://cleardeskiq.com/menu-price-calculator.html): menu price for a target food cost.
 - [Food truck break-even calculator](https://cleardeskiq.com/food-truck-break-even-calculator.html): sales needed to cover costs.
+
+## Custom software
+
+- [Custom software for your business](https://cleardeskiq.com/custom-software.html): custom software for one small business (scheduling and dispatch, quotes, job tracking, inventory, customer request pages) from the team that makes ClearDesk IQ. Free written look at how the business works (questionnaire or screen recording, no calls), fixed written quote, build, test on real examples, handover. Founding-client price: Single-Workflow App $2,500 for agreements signed by January 31, 2027; from February 1, 2027 it starts at $3,500. 50% deposit, scope in writing, the client owns their data. Contact: cleardeskiq@outlook.com.
 
 ## Help and questions
 

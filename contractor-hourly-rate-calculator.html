@@ -23,6 +23,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="manifest" href="site.webmanifest">
 <link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){var u=navigator.userAgent||"";if(/Android|iPhone|iPad|iPod|Mobile|Silk|Kindle/i.test(u)||(navigator.maxTouchPoints>1&&/Macintosh/.test(u)))document.documentElement.classList.add("is-phone")})()</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Contractor Hourly Rate Calculator","description":"Contractor hourly rate calculator: owner pay, tax, overhead and billable hours, not 2,080. Handyman and electrician examples. Free, runs in your browser.","url":"https://cleardeskiq.com/contractor-hourly-rate-calculator.html","applicationCategory":"BusinessApplication","operatingSystem":"Any modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"ClearDesk IQ","url":"https://cleardeskiq.com/"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cleardeskiq.com/"},{"@type":"ListItem","position":2,"name":"Free calculators","item":"https://cleardeskiq.com/calculators/"},{"@type":"ListItem","position":3,"name":"Contractor hourly rate calculator","item":"https://cleardeskiq.com/contractor-hourly-rate-calculator.html"}]}</script>
 </head>
@@ -86,7 +87,7 @@
         </ul>
         <div class="side-cta result-cta">
           <p class="small result-cta-line" id="hr-cta">Enter owner pay, overhead and billable hours to see your rate.</p>
-          <a class="button button-store button-sm" href="https://apps.microsoft.com/detail/9PL41B197M7R?cid=web-calc-hourly-rate" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Try it in the Microsoft Store</a>
+          <div class="next-steps"><a class="button button-store button-sm next-pc" href="https://apps.microsoft.com/detail/9PL41B197M7R?cid=web-calc-hourly-rate" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Free trial on your PC</a><a class="button button-store button-sm next-phone" href="https://apps.microsoft.com/detail/9PL41B197M7R?cid=web-calc-hourly-rate-phone" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Send to my PC: free trial</a></div>
         </div>
         <div id="hr-msgs" class="msgs" role="status"></div>
         <button type="button" class="button button-ghost button-sm print-btn no-print" onclick="window.print()">Save as PDF or print</button>
@@ -145,7 +146,7 @@
     <div class="footer-grid">
       <div>
         <p class="footer-brand"><img src="favicon.svg" width="34" height="34" alt="">ClearDesk IQ</p>
-        <p>Run your small business from one place. A business money-and-time tool: a complete business management system. One payment. No monthly fees.</p>
+        <p><strong style="color:#fff">No subscription. Pay once, it's yours to keep.</strong> A business money-and-time tool for small businesses on Windows: run quotes, jobs, invoices and profit from one place.</p>
         <p class="small" style="color:#9fb4c7">For contractors: Windows 10 and 11 &middot; $79.99 one time on the Microsoft Store<br>Restaurant Edition: on the Microsoft Store</p>
       </div>
       <div>
@@ -160,6 +161,8 @@
           <li><a href="calculators/index.html">All free calculators</a></li>
           <li><a href="markup-vs-margin-calculator.html">Free markup vs margin calculator</a></li>
           <li><a href="food-cost-calculator.html">Free food cost calculator</a></li>
+          <li><a href="food-cost-variance-calculator.html">Free food cost variance calculator</a></li>
+          <li><a href="subscription-cost-calculator.html">Free subscription vs one-time cost calculator</a></li>
           <li><a href="prime-cost-calculator.html">Free prime cost calculator</a></li>
           <li><a href="job-profitability-calculator.html">Free job profitability calculator</a></li>
           <li><a href="estimate-vs-actual-job-profit-calculator.html">Free estimate vs actual job cost calculator</a></li>
@@ -183,6 +186,7 @@
       <div>
         <h2>Company</h2>
         <ul>
+          <li><a href="custom-software.html">Custom software for your business</a></li>
           <li><a href="privacy.html">Privacy</a></li>
           <li><a href="terms.html">Terms</a></li>
           <li><a href="https://apps.microsoft.com/detail/9PL41B197M7R?cid=web-calc-hourly-rate" rel="noopener">Get it on the Microsoft Store</a></li>
@@ -193,6 +197,6 @@
   </div>
 </footer>
 <script src="assets/js/calc-wave1.js" defer></script>
-<script src="assets/js/pc-handoff.js?v=4" defer></script>
+<script src="assets/js/pc-handoff.js?v=3" defer></script>
 </body>
 </html>

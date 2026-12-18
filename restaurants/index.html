@@ -23,6 +23,7 @@
 <link rel="apple-touch-icon" href="../apple-touch-icon.png">
 <link rel="manifest" href="../site.webmanifest">
 <link rel="stylesheet" href="../assets/css/site.css">
+<script>(function(){var u=navigator.userAgent||"";if(/Android|iPhone|iPad|iPod|Mobile|Silk|Kindle/i.test(u)||(navigator.maxTouchPoints>1&&/Macintosh/.test(u)))document.documentElement.classList.add("is-phone")})()</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"ClearDesk IQ Restaurant Edition","applicationCategory":"BusinessApplication","operatingSystem":"Windows 10 (version 2004 or later), Windows 11; 64-bit (x64)","description":"Windows app for one restaurant location: recipe and plate costing from ingredient prices, food cost %, prime cost, vendor price alerts, inventory counts and daily sales entered by hand. One payment. Records stay on your computer. No point-of-sale link.","url":"https://cleardeskiq.com/restaurants/","downloadUrl":"https://apps.microsoft.com/detail/9PFG9FDW352B","image":"https://cleardeskiq.com/og-image.png","offers":{"@type":"Offer","price":"79.99","priceCurrency":"USD","availability":"https://schema.org/InStock","url":"https://apps.microsoft.com/detail/9PFG9FDW352B"}}</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cleardeskiq.com/"},{"@type":"ListItem","position":2,"name":"For restaurants","item":"https://cleardeskiq.com/restaurants/"}]}</script>
 </head>
@@ -41,36 +42,48 @@
 </header>
 <main id="main">
 
-<section class="hero hero-v2 restaurant">
-  <div class="container hero-grid">
-    <div class="hero-text">
+<section class="hero hero-splash restaurant" aria-labelledby="hero-h">
+  <div class="container splash-grid">
+    <div class="splash-text">
       <div class="aud-chips" role="group" aria-label="Choose your edition">
         <a class="chip" href="../contractors/index.html">Trades</a>
         <span class="chip on" aria-current="page">Restaurants</span>
       </div>
-      <h1>What does that plate really cost?</h1>
-      <ul class="pain-chips" aria-label="Pain points"><li>Do you know a plate's real cost?</li><li>Fees for everything?</li><li>Locked in?</li></ul>
-      <p class="lead">ClearDesk IQ Restaurant Edition is a Windows app: cost every plate from your ingredients, see food cost % and prime cost, and price each dish to hit your target. $79.99 once.</p>
-      <div class="cta-row"><a class="button button-store button-lg" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-restaurants-hero" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Get it on the Microsoft Store - $79.99 once</a></div>
-      <p class="small"><a href="../food-cost-calculator.html">Or try the free food cost calculator</a></p>
-      <ul class="trust-row">
-        <li>Pay once, nothing renews</li>
-        <li>Records stay on your PC</li>
-        <li>Export to Excel or CSV any time</li>
-      </ul>
-      <p class="cta-note">Windows 10 or 11 PC only. Not available on Mac, phone or tablet.</p>
+      <h1 id="hero-h">What does each plate really cost? <span class="accent">No subscription. Pay once, it's yours to keep.</span></h1>
+      <p class="splash-sub">A Windows app for one restaurant location. Cost every dish from your ingredient prices, watch food cost % and prime cost, and get an alert when a supplier price jump pushes a dish over target.</p>
+      <div class="cta-row"><a class="button button-teal button-xl" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-restaurants-hero" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg><span class="lbl-pc">Start free trial on the Microsoft Store</span><span class="lbl-phone">Send to my PC: free trial</span></a></div>
+      <p class="splash-note"><span class="lbl-pc">Windows 10 or 11 PC. Pay once, no contract. See the current price in the Store.</span><span class="lbl-phone">ClearDesk runs on a Windows PC. Send yourself the link and open it there.</span></p>
+      <aside class="bonus" aria-label="Bonus feature included"><span class="bonus-badge">BONUS INCLUDED</span><p class="bonus-title">Specials builder</p><p class="bonus-line">See what is worth featuring this week, then build a special and price it before it goes on the board.</p><p class="bonus-line bonus-more">Also on your This week screen: alerts when a supplier price jump pushes a dish over target.</p><p class="bonus-small"><a href="../food-cost-calculator.html">Or try the free food cost calculator first</a></p></aside>
     </div>
-    <div class="hero-visual">
-      <div class="card honest">
-        <h2 style="font-size:1.3rem">Honest limits</h2>
-        <ul class="plain-list">
-          <li><strong>No POS link.</strong> Daily sales are typed in by hand.</li>
-          <li>One location.</li>
-          <li>Windows PC only.</li>
-          <li>No payroll and no tax filing.</li>
-        </ul>
-      </div>
+    <div class="splash-visual">
+      <figure class="shot-flat"><img src="../assets/img/app/restaurant-menu-board.jpg" width="1200" height="1285" alt="Menu board in ClearDesk IQ Restaurant Edition: plate cost, menu price, food cost % and profit per plate for each dish in a sample cafe" fetchpriority="high"></figure>
+      <p class="splash-cap">Real screen. Sample cafe, fictional data. From ClearDesk IQ Restaurant Edition 1.1.0.</p>
     </div>
+  </div>
+</section>
+
+<section class="why-switch" aria-labelledby="why-h">
+  <div class="container">
+    <p class="eyebrow">Why switch</p>
+    <h2 id="why-h">Monthly fees, contracts and locked-up records are common complaints about restaurant software.</h2>
+    <ul class="why-grid">
+      <li><span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>No contract</h3><p>You buy it once in the Microsoft Store. There is no agreement to sign and nothing to cancel.</p></li>
+      <li><span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></span><h3>Nothing renews</h3><p>No monthly bill and no yearly renewal. The Store page shows the current price.</p></li>
+      <li><span class="why-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l8 3v6c0 4.5-3.4 8-8 9-4.6-1-8-4.5-8-9V6l8-3z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></svg></span><h3>Your records stay on your PC</h3><p>Not on a vendor's server. Export to Excel or CSV any time, with no subscription needed to get them out.</p></li>
+    </ul>
+    <p class="why-limits"><strong>Honest limits:</strong> no POS link (you type daily sales by hand), one location, Windows PC only, no payroll, no tax filing.</p>
+  </div>
+</section>
+
+<section class="block">
+  <div class="container splash-grid alerts-row">
+    <div>
+      <p class="eyebrow">Real screen</p>
+      <h2>A supplier price jumps. The app says so.</h2>
+      <p class="lead-in" style="margin-left:0">Your This week screen lists the most urgent items first, such as an ingredient that rose in price and the dish it pushed over target, with a button to raise the menu price.</p>
+      <p class="small">Sample cafe, fictional data. From ClearDesk IQ Restaurant Edition 1.1.0.</p>
+    </div>
+    <figure class="shot-flat"><img src="../assets/img/app/restaurant-price-alerts.jpg" width="1200" height="1160" alt="This week screen in ClearDesk IQ Restaurant Edition: an alert that romaine hearts are up 18.2 percent and Chicken Caesar is now 32.2 percent food cost, with a button to raise the price to 10.50 dollars" loading="lazy" decoding="async"></figure>
   </div>
 </section>
 
@@ -80,7 +93,7 @@
     <h2 id="rpain-h">Six common restaurant complaints, and the answer</h2>
     <div class="pain-grid">
       <div class="pain-card"><h3>Do you know a plate's real cost?</h3><p>Plate cost and food cost % from your ingredient prices.</p></div>
-      <div class="pain-card"><h3>Fees for everything</h3><p>$79.99 once. No monthly fees.</p></div>
+      <div class="pain-card"><h3>Fees for everything</h3><p>Pay once. No monthly fees.</p></div>
       <div class="pain-card"><h3>Food cost found too late</h3><p>Know your food cost before month-end.</p></div>
       <div class="pain-card"><h3>Locked in</h3><p>No contract. Nothing renews.</p></div>
       <div class="pain-card"><h3>Prices rose, menu didn't</h3><p>Test a new price with the food cost calculator before you change the menu.</p></div>
@@ -113,19 +126,22 @@
 
 <section class="block closing">
   <div class="container center">
-    <h2>What does that plate really cost?</h2>
-    <p class="lead-in">$79.99 once on the Microsoft Store. No monthly fees.</p>
-    <p><a class="button button-store button-lg" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-restaurants-close" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Get it on the Microsoft Store - $79.99 once</a></p>
+    <h2>What does each plate really cost?</h2>
+    <p class="lead-in">Pay once on the Microsoft Store. No contract. No monthly fees. See the current price on the Store page.</p>
+    <p><a class="button button-store button-lg" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-restaurants-close" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg><span class="lbl-pc">Start free trial on the Microsoft Store</span><span class="lbl-phone">Send to my PC: free trial</span></a></p>
     <p class="small"><a href="../contractors/index.html">Running a trades business instead? See the trades edition.</a></p>
   </div>
 </section>
+
+<div class="m-sticky" id="sticky-bar" aria-label="Quick action"><a class="button button-teal" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-restaurants-sticky" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg><span class="lbl-pc">Start free trial on the Microsoft Store</span><span class="lbl-phone">Send to my PC: free trial</span></a></div>
+<script>(function(){document.documentElement.classList.add('js');var b=document.getElementById('sticky-bar'),h=document.querySelector('.hero-splash');if(!b)return;if(!h||!('IntersectionObserver' in window)){b.classList.add('on');return;}new IntersectionObserver(function(e){b.classList.toggle('on',!e[0].isIntersecting);}).observe(h);})();</script>
 </main>
 <footer class="site-footer">
   <div class="container">
     <div class="footer-grid">
       <div>
         <p class="footer-brand"><img src="../favicon.svg" width="34" height="34" alt="">ClearDesk IQ</p>
-        <p>Run your small business from one place. A business money-and-time tool: a complete business management system. One payment. No monthly fees.</p>
+        <p><strong style="color:#fff">No subscription. Pay once, it's yours to keep.</strong> A business money-and-time tool for small businesses on Windows: run quotes, jobs, invoices and profit from one place.</p>
         <p class="small" style="color:#9fb4c7">Trades edition: Windows 10 and 11 &middot; $79.99 one time on the Microsoft Store<br>Restaurant Edition: on the Microsoft Store</p>
       </div>
       <div>
@@ -140,6 +156,8 @@
           <li><a href="../calculators/index.html">All free calculators</a></li>
           <li><a href="../markup-vs-margin-calculator.html">Free markup vs margin calculator</a></li>
           <li><a href="../food-cost-calculator.html">Free food cost calculator</a></li>
+          <li><a href="../food-cost-variance-calculator.html">Free food cost variance calculator</a></li>
+          <li><a href="../subscription-cost-calculator.html">Free subscription vs one-time cost calculator</a></li>
           <li><a href="../prime-cost-calculator.html">Free prime cost calculator</a></li>
           <li><a href="../job-profitability-calculator.html">Free job profitability calculator</a></li>
           <li><a href="../estimate-vs-actual-job-profit-calculator.html">Free estimate vs actual job cost calculator</a></li>
@@ -163,6 +181,7 @@
       <div>
         <h2>Company</h2>
         <ul>
+          <li><a href="../custom-software.html">Custom software for your business</a></li>
           <li><a href="../privacy.html">Privacy</a></li>
           <li><a href="../terms.html">Terms</a></li>
           <li><a href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-restaurants" rel="noopener">Get it on the Microsoft Store</a></li>
@@ -173,6 +192,6 @@
   </div>
 </footer>
 
-<script src="../assets/js/pc-handoff.js?v=4" defer></script>
+<script src="../assets/js/pc-handoff.js?v=3" defer></script>
 </body>
 </html>
