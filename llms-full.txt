@@ -5,23 +5,24 @@ Generated from the site HTML on 2026-11-14. Facts as stated on each page. Page m
 ===== https://cleardeskiq.com/index.html
 Contractors
 Restaurants
-See which jobs made money. Pay once, not every month.
-Busy, but is it profit?
-Another monthly bill?
-Who still owes you?
-ClearDesk IQ is a Windows app for small contractors: record a cost once, watch each job's profit update, see who still owes you. $79.99 once.
-Get it on the Microsoft Store - $79.99 once
-Or try the free job profit check below
-Pay once, nothing renews
-Records stay on your PC
-Works offline, no account
-Export to Excel or CSV any time
-Windows 10 or 11 PC only. Buy and install from the Microsoft Store.
-ClearDesk IQ · Jobs & profit
-Estimate, contract before tax $34,992.00
-Spent so far, recorded costs $15,602.00
-Forecast profit, 25.5% margin $8,940.00
-Sample company, fictional data. Screen from ClearDesk IQ 1.0.2.
+No subscription. Pay once, it's yours to keep.
+ClearDesk IQ is business software for small contractors on Windows. Quotes, jobs, invoices and job profit in one place: enter a cost once, then see which jobs made money and who still owes you.
+Start free trial on the Microsoft Store Send to my PC: free trial
+Windows 10 or 11 PC. Pay once, nothing renews. See the current price in the Store. ClearDesk runs on a Windows PC. Send yourself the link and open it there.
+BONUS INCLUDED Profit-leak detector (Profit review)
+Lists jobs on track to lose money, jobs under your target margin, invoices more than 30 days late and extras you have not billed. Each flag says what to check next.
+It reads the records you enter. It points to what to check, and cannot find costs you never typed in. How it works
+ClearDesk IQ · Profit review
+Real screen. Sample company, fictional data. From ClearDesk IQ 1.0.2.
+Why switch
+Price rises, contracts and locked-up records are common complaints about business software.
+No contract
+You buy it once in the Microsoft Store. There is no agreement to sign and nothing to cancel.
+Nothing renews
+No monthly bill and no yearly renewal. The Store page shows the current price.
+Your records stay on your PC
+Not on a vendor's server. Export to Excel or CSV any time, with no subscription needed to get them out.
+Honest limits: Windows PC only, no bank feeds, no payroll, no tax filing. See everything it does not do . Or try the free job profit check below .
 Did that job make money?
 Type your numbers. See the profit in red or green.
 Runs in your browser. Nothing you type is stored or sent. Overhead is left at zero here. The full job profitability calculator adds overhead, labor and a target margin.
@@ -40,7 +41,7 @@ Six common complaints, and what ClearDesk IQ does about each
 Busy, but is it profit?
 See each job's profit in red or green.
 Another monthly bill
-$79.99 once. No monthly fee.
+Pay once. No monthly fee.
 Your data, their servers
 Records stay on your PC. Export to Excel or CSV any time.
 Typing it twice
@@ -82,7 +83,7 @@ Monthly fee you pay ($)
 Years
 Over 3 years, a $40 a month plan costs $1,440. ClearDesk IQ costs $79.99 once.
 Runs in your browser. Nothing you type is stored or sent. See the full comparison .
-$79.99 once. The Microsoft Store shows the final price, including any tax, at checkout.
+Pay once. The Microsoft Store shows the current price, including any tax, at checkout.
 What it does not do
 Windows PC only. No Mac, phone or tablet app.
 No bank feeds. You enter amounts yourself.
@@ -113,11 +114,17 @@ Yes. Export to Excel or CSV any time.
 Does it work on a phone or Mac?
 No. ClearDesk IQ is a Windows PC app only.
 All questions
-See which jobs made money. Pay once, not every month.
-$79.99 once on the Microsoft Store. No monthly fees.
-Get it on the Microsoft Store - $79.99 once
-Email me the link
-Get it on the Microsoft Store - $79.99 once
+Custom software
+Need software built around how your business works?
+The team behind ClearDesk IQ also builds custom software for single businesses: scheduling and dispatch, quotes, job tracking, inventory and customer request pages. You get a fixed written quote before any work starts, and your data stays yours.
+See custom software
+Founding-client price
+Single-Workflow App: $2,500 for agreements signed by January 31, 2027. From February 1, 2027, a Single-Workflow App starts at $3,500.
+Larger systems are quoted from a written scope.
+No subscription. Pay once, it's yours to keep.
+Buy ClearDesk IQ once on the Microsoft Store and run quotes, jobs, invoices and job profit on your own PC. See the current price on the Store page.
+Start free trial on the Microsoft Store Send to my PC: free trial
+Start free trial on the Microsoft Store Send to my PC: free trial
 Guides
 Short pages that start from one real job problem, with the free calculators to test the numbers.
 Answers
@@ -137,7 +144,7 @@ Home / For contractors
 For contractors · Available now
 Which jobs made money? Who still owes you?
 Built by a contractor, for contractors.
-ClearDesk IQ for contractors: bids, jobs, invoices, job costs and crew hours in one Windows app. A business money-and-time tool: a complete business management system. $79.99 once. No monthly fees.
+No subscription. Pay once, it's yours to keep. ClearDesk IQ for contractors: bids, jobs, invoices, job costs and crew hours in one Windows app. A business money-and-time tool: a complete business management system. $79.99 once. No monthly fees.
 Get it on the Microsoft Store
 Windows 10 (version 2004 or later) or Windows 11, 64-bit. No account to create. Works offline.
 Paying monthly now? Type your number and compare it with $79.99 once.
@@ -274,28 +281,34 @@ Landscapers
 ===== https://cleardeskiq.com/restaurants/index.html
 Contractors
 Restaurants
-What does that plate really cost?
-Do you know a plate's real cost?
-Fees for everything?
-Locked in?
-ClearDesk IQ Restaurant Edition is a Windows app: cost every plate from your ingredients, see food cost % and prime cost, and price each dish to hit your target. $79.99 once.
-Get it on the Microsoft Store - $79.99 once
-Or try the free food cost calculator
-Pay once, nothing renews
-Records stay on your PC
-Export to Excel or CSV any time
-Windows 10 or 11 PC only. Not available on Mac, phone or tablet.
-Honest limits
-No POS link. Daily sales are typed in by hand.
-One location.
-Windows PC only.
-No payroll and no tax filing.
+What does each plate really cost? No subscription. Pay once, it's yours to keep.
+A Windows app for one restaurant location. Cost every dish from your ingredient prices, watch food cost % and prime cost, and get an alert when a supplier price jump pushes a dish over target.
+Start free trial on the Microsoft Store Send to my PC: free trial
+Windows 10 or 11 PC. Pay once, no contract. See the current price in the Store. ClearDesk runs on a Windows PC. Send yourself the link and open it there.
+BONUS INCLUDED Specials builder
+See what is worth featuring this week, then build a special and price it before it goes on the board.
+Also on your This week screen: alerts when a supplier price jump pushes a dish over target.
+Or try the free food cost calculator first
+Real screen. Sample cafe, fictional data. From ClearDesk IQ Restaurant Edition 1.1.0.
+Why switch
+Monthly fees, contracts and locked-up records are common complaints about restaurant software.
+No contract
+You buy it once in the Microsoft Store. There is no agreement to sign and nothing to cancel.
+Nothing renews
+No monthly bill and no yearly renewal. The Store page shows the current price.
+Your records stay on your PC
+Not on a vendor's server. Export to Excel or CSV any time, with no subscription needed to get them out.
+Honest limits: no POS link (you type daily sales by hand), one location, Windows PC only, no payroll, no tax filing.
+Real screen
+A supplier price jumps. The app says so.
+Your This week screen lists the most urgent items first, such as an ingredient that rose in price and the dish it pushed over target, with a button to raise the menu price.
+Sample cafe, fictional data. From ClearDesk IQ Restaurant Edition 1.1.0.
 Sound familiar?
 Six common restaurant complaints, and the answer
 Do you know a plate's real cost?
 Plate cost and food cost % from your ingredient prices.
 Fees for everything
-$79.99 once. No monthly fees.
+Pay once. No monthly fees.
 Food cost found too late
 Know your food cost before month-end.
 Locked in
@@ -312,10 +325,11 @@ Be clear before you buy
 Daily sales are typed in by hand
 The Restaurant Edition has no POS link. You enter each day's sales yourself. It is built for one location, on a Windows PC.
 Know your food cost before month-end. Recipe costing, vendor price alerts, inventory, daily sales and prime cost.
-What does that plate really cost?
-$79.99 once on the Microsoft Store. No monthly fees.
-Get it on the Microsoft Store - $79.99 once
+What does each plate really cost?
+Pay once on the Microsoft Store. No contract. No monthly fees. See the current price on the Store page.
+Start free trial on the Microsoft Store Send to my PC: free trial
 Running a contracting business instead? See the contractor edition.
+Start free trial on the Microsoft Store Send to my PC: free trial
 
 ===== https://cleardeskiq.com/features.html
 Home / Features
@@ -571,6 +585,65 @@ Windows 10 (version 2004 or later) or Windows 11
 No account needed. Works offline.
 No contract to sign. Nothing renews. Export any time.
 Sold and installed through the Microsoft Store
+
+===== https://cleardeskiq.com/custom-software.html
+Home / Custom software
+Custom software · Founding-client price until January 31, 2027
+Custom software for your business
+Software built around how your business already works, from the team that makes ClearDesk IQ. A fixed written quote before any work starts, and your data stays yours.
+Email cleardeskiq@outlook.com How it works
+Everything happens in writing: a short questionnaire or a screen recording of how you work. No calls needed.
+What we build
+One business, one process, done properly
+For work that now runs on paper, texts, whiteboards or tangled spreadsheets.
+Scheduling and dispatch
+Who goes where and when, with a clear job list for each day.
+Quotes and estimates
+Build a quote from your own prices and send a clean PDF.
+Job tracking
+Status, notes, photos, hours, and cost against price for every job.
+Inventory and parts
+What is on the shelf or the truck, and when to reorder.
+Customer request pages
+Customers request service or check the status of a request.
+Start from ClearDesk IQ
+Use our own Windows app as the starting point and shape it to your workflow, or start from a blank page.
+How it works
+From a written look to handover
+A free written look at how you work
+Send a short written questionnaire or a screen recording of how you work today. We reply with one page that says what the software would do. Everything is in writing, at no cost.
+A fixed written quote
+A fixed price for version 1, with what is and is not included. Hosting, domain or other third-party fees, if any, are listed up front and paid in your name.
+Build
+We plan about 3 to 6 weeks for a Single-Workflow App; larger systems take longer. Your quote gives the dates, which depend on how quickly feedback and sample data come back.
+Test on your real examples
+We test with your own examples, including an unusual case, and you approve the result before handover.
+Handover
+A written how-to guide, and your data exported to you in a standard format.
+Proof that we ship
+ClearDesk IQ is our own software, live on the Microsoft Store
+We designed, built and released ClearDesk IQ ourselves: a Windows app for quotes, jobs, invoices, hours and profit, sold in a Contractor Edition and a Restaurant Edition. It is the work you can check for yourself before you hire us.
+Contractor Edition in the Store Restaurant Edition in the Store
+Founding-client price
+$2,500
+Single-Workflow App, for agreements signed by January 31, 2027
+From February 1, 2027, a Single-Workflow App starts at $3,500.
+A Single-Workflow App covers one process end to end, such as quote to invoice or job scheduling, as set out in your written scope. Larger systems with several linked processes, roles, reports or a customer view are quoted from a written scope. Your written quote confirms the price before any work starts.
+Terms
+50% deposit to start , 50% on your approval before handover.
+Scope in writing. Extras are quoted first. Nothing is added to your bill without your yes.
+Two revision rounds included. More rounds are quoted first.
+You own your data and can export it any time. Code ownership is agreed in writing before work starts.
+Support after launch is optional and quoted separately. Nothing recurring unless you sign up for it.
+Once work begins, deposits and completed work are final sale. That is why the scope, drafts and approvals are agreed in writing first.
+What we do not promise
+No guarantee of more sales, saved hours or search rankings.
+We build what the written scope says and test it with your examples.
+New software only helps if your team uses it.
+If your needs are bigger than a small build can do well, we say so before you spend money.
+Tell us how you work today
+Email cleardeskiq@outlook.com with a short description or a screen recording of the process you want to fix. We reply in writing. You can also reach us from the contact page .
+Email us about custom software
 
 ===== https://cleardeskiq.com/job-costing-app-no-monthly-fee.html
 Home / Job costing with no monthly fee

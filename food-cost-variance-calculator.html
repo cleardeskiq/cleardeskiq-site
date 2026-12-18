@@ -1,0 +1,187 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Food Cost Variance Calculator | ClearDesk IQ</title>
+<meta name="description" content="Actual food cost from stock counts against the recipe cost of what sold. Free, runs in your browser, nothing stored.">
+<meta name="theme-color" content="#10273f">
+<meta name="msvalidate.01" content="86BB0DA1C3A9B38085B1FF7E469B3E65" />
+<link rel="canonical" href="https://cleardeskiq.com/food-cost-variance-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ClearDesk IQ">
+<meta property="og:title" content="Food Cost Variance Calculator | ClearDesk IQ">
+<meta property="og:description" content="Actual food cost from stock counts against the recipe cost of what sold. Free, runs in your browser, nothing stored.">
+<meta property="og:url" content="https://cleardeskiq.com/food-cost-variance-calculator.html">
+<meta property="og:image" content="https://cleardeskiq.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ClearDesk IQ: run your whole business from one place. One payment, no monthly fees.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){var u=navigator.userAgent||"";if(/Android|iPhone|iPad|iPod|Mobile|Silk|Kindle/i.test(u)||(navigator.maxTouchPoints>1&&/Macintosh/.test(u)))document.documentElement.classList.add("is-phone")})()</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Food cost variance calculator","description":"Free calculator for actual food cost from opening stock, purchases and closing stock, compared with recipe food cost.","url":"https://cleardeskiq.com/food-cost-variance-calculator.html","applicationCategory":"BusinessApplication","operatingSystem":"Any modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"ClearDesk IQ","url":"https://cleardeskiq.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cleardeskiq.com/"},{"@type":"ListItem","position":2,"name":"Free calculators","item":"https://cleardeskiq.com/calculators/"},{"@type":"ListItem","position":3,"name":"Food cost variance calculator","item":"https://cleardeskiq.com/food-cost-variance-calculator.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="logo" href="index.html" aria-label="ClearDesk IQ home"><img src="favicon.svg" width="34" height="34" alt="">ClearDesk <span class="iq">IQ</span></a>
+    <nav class="nav" aria-label="Main"><a href="contractors/index.html">Contractors</a><a href="restaurants/index.html">Restaurants</a><a href="calculators/index.html">Free calculators</a><a href="pricing.html">Pricing</a><a href="help/index.html">Help</a></nav>
+    <a class="button button-store button-sm header-cta" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-calc-food-variance" rel="noopener">Get it on the Microsoft Store</a>
+    <details class="menu">
+      <summary aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</summary>
+      <nav class="menu-panel" aria-label="Mobile"><a href="contractors/index.html">Contractors</a><a href="restaurants/index.html">Restaurants</a><a href="calculators/index.html">Free calculators</a><a href="pricing.html">Pricing</a><a href="help/index.html">Help</a><a href="download.html">Download</a><a href="contact.html">Contact &amp; support</a><a class="button button-store button-sm" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-calc-food-variance" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Get it on the Microsoft Store</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head">
+  <div class="container">
+    <p class="crumbs"><a href="index.html">Home</a> / <a href="calculators/index.html">Free calculators</a> / Food cost variance calculator</p>
+    <h1>Food cost variance calculator</h1>
+    <p class="lead">Compare the food you actually used with what your recipes say you should have used. Enter opening stock, purchases, closing stock, food sales and the recipe cost of what sold. Free, runs in your browser, no sign-up.</p>
+  </div>
+</section>
+<section class="block">
+  <div class="container">
+    <form id="fv-form" class="calc" onsubmit="return false">
+      <div class="card">
+        <h2 class="h-sm">Your numbers for one period</h2>
+        <div class="fields">
+          <div class="field"><label for="fv-open">Opening stock at cost ($)</label><input id="fv-open" type="text" inputmode="decimal" value="1200"></div>
+          <div class="field"><label for="fv-purch">Purchases in the period ($)</label><input id="fv-purch" type="text" inputmode="decimal" value="3400"></div>
+          <div class="field"><label for="fv-close">Closing stock at cost ($)</label><input id="fv-close" type="text" inputmode="decimal" value="1100"></div>
+          <div class="field"><label for="fv-sales">Food sales in the period ($)</label><input id="fv-sales" type="text" inputmode="decimal" value="10000"></div>
+          <div class="field" style="grid-column:1/-1"><label for="fv-theo">Recipe cost of everything sold ($)</label><input id="fv-theo" type="text" inputmode="decimal" value="2900"></div>
+        </div>
+      </div>
+      <div class="card" aria-live="polite">
+        <h2 class="h-sm">What the numbers say</h2>
+        <ul class="result-list">
+          <li><span>Actual food used (cost)</span><strong id="fv-actual">n/a</strong></li>
+          <li><span>Actual food cost % of sales</span><strong id="fv-actual-pct">n/a</strong></li>
+          <li><span>Recipe food cost % of sales</span><strong id="fv-theo-pct">n/a</strong></li>
+          <li><span>Variance (actual minus recipe)</span><strong id="fv-variance">n/a</strong></li>
+          <li><span>Variance as a % of recipe cost</span><strong id="fv-variance-pct">n/a</strong></li>
+        </ul>
+        <div class="side-cta result-cta">
+          <p class="small result-cta-line" id="fv-cta">Enter all five numbers to see the variance.</p>
+          <div class="next-steps"><a class="button button-store button-sm next-pc" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-calc-food-variance" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Free trial on your PC</a><a class="button button-store button-sm next-phone" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-calc-food-variance-phone" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Send to my PC: free trial</a></div>
+        </div>
+        <button type="button" class="button button-ghost button-sm print-btn no-print" onclick="window.print()">Save as PDF or print</button>
+        <div id="fv-msgs" class="msgs" role="status"></div>
+      </div>
+    </form>
+    <div class="side-cta" style="margin:28px 0"><p class="small" style="margin:0 0 12px"><strong>ClearDesk IQ</strong> runs bids, jobs, invoices and job costs in one Windows app. $79.99 one time, no monthly fees.</p><a class="button button-store button-sm" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-calc-food-variance" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Get ClearDesk IQ on the Microsoft Store</a></div>
+    <p class="small" style="margin-top:14px">Estimates only, from the numbers you enter. Not tax, legal or accounting advice. Example numbers are fictional.</p>
+  </div>
+</section>
+<section class="block soft">
+  <div class="container grid-2" style="gap:40px;align-items:start">
+    <div class="prose">
+      <h2>The formulas</h2>
+      <ul>
+        <li><strong>Actual food used</strong> = opening stock + purchases - closing stock.</li>
+        <li><strong>Actual food cost %</strong> = actual food used / food sales x 100.</li>
+        <li><strong>Recipe food cost %</strong> = recipe cost of what sold / food sales x 100.</li>
+        <li><strong>Variance</strong> = actual food used - recipe cost of what sold. Positive means over the recipe.</li>
+      </ul>
+      <h2>A worked example</h2>
+      <p>Opening stock $1,200, purchases $3,400 and closing stock $1,100 give actual food used of $3,500. Food sales are $10,000, so actual food cost is 35.00%. The recipes predict $2,900 for what sold, which is 29.00%. The variance is $600, or 20.69% above the recipe cost. That gap is the first place to look.</p>
+      <h2>Why the count matters</h2>
+      <p>A variance only means something when the three stock counts and the sales cover the same dates. A stock count taken one day late can move the number more than a week of waste.</p>
+      <p class="small">For the target you set, see the <a href="food-cost-calculator.html">food cost per plate calculator</a> and the <a href="prime-cost-calculator.html">prime cost calculator</a>.</p>
+    </div>
+    <div class="card">
+      <h3>Restaurant Edition: recipe cost from your ingredients</h3>
+      <p>ClearDesk IQ Restaurant Edition builds each dish from ingredient prices and shows plate cost, food cost % and profit per plate, with vendor price history.</p>
+      <div class="store-row"><a class="button button-store" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-calc-food-variance" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Get Restaurant Edition on the Microsoft Store</a></div>
+      <p class="cta-note">$79.99 one time. No monthly fees. Windows PC only.</p>
+    </div>
+  </div>
+</section>
+<section class="block soft calc-faq-wrap">
+  <div class="container narrow prose calc-faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>How is actual food cost counted?</summary><p>Actual food cost = opening stock + purchases - closing stock, for the same period. It is the food you really used, including waste and portioning errors.</p></details>
+    <details><summary>What is theoretical (recipe) food cost?</summary><p>The cost your recipes predict: each dish cost multiplied by the units sold, added up. Use the same period and the same food sales as the actual number.</p></details>
+    <details><summary>What is a good variance?</summary><p>Keep it as close to zero as you can. A variance above zero means you used more food than the recipes predict. Track it each period and look at the largest gaps first.</p></details>
+    <details><summary>Why would actual be lower than the recipes?</summary><p>Recipes can overstate portions, or sales can be missing from the count (unrung items, staff meals not recorded). Check both before you blame the kitchen.</p></details>
+    <details><summary>Which period should I use?</summary><p>Use the same length for all three stock counts and the sales, usually one week or one month. Mixing periods gives a false variance.</p></details>
+    <details><summary>Does this include labor?</summary><p>No. This is food only. Use the prime cost calculator for labor with food and drink cost.</p></details>
+    <details><summary>Are the numbers I type stored or sent?</summary><p>No. The page runs in your browser. Nothing you type is stored or sent.</p></details>
+  </div>
+</section>
+<section class="block tight calc-related">
+  <div class="container">
+    <p class="small"><strong>Related free calculators:</strong> <a href="food-cost-calculator.html">Food cost per plate calculator</a> &middot; <a href="prime-cost-calculator.html">Prime cost calculator</a> &middot; <a href="menu-price-calculator.html">Menu price calculator</a> &middot; <a href="calculators/index.html">All free calculators</a></p>
+  </div>
+</section>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"How is actual food cost counted?","acceptedAnswer":{"@type":"Answer","text":"Actual food cost = opening stock + purchases - closing stock, for the same period. It is the food you really used, including waste and portioning errors."}},{"@type":"Question","name":"What is theoretical (recipe) food cost?","acceptedAnswer":{"@type":"Answer","text":"The cost your recipes predict: each dish cost multiplied by the units sold, added up. Use the same period and the same food sales as the actual number."}},{"@type":"Question","name":"What is a good variance?","acceptedAnswer":{"@type":"Answer","text":"Keep it as close to zero as you can. A variance above zero means you used more food than the recipes predict. Track it each period and look at the largest gaps first."}},{"@type":"Question","name":"Why would actual be lower than the recipes?","acceptedAnswer":{"@type":"Answer","text":"Recipes can overstate portions, or sales can be missing from the count (unrung items, staff meals not recorded). Check both before you blame the kitchen."}},{"@type":"Question","name":"Which period should I use?","acceptedAnswer":{"@type":"Answer","text":"Use the same length for all three stock counts and the sales, usually one week or one month. Mixing periods gives a false variance."}},{"@type":"Question","name":"Does this include labor?","acceptedAnswer":{"@type":"Answer","text":"No. This is food only. Use the prime cost calculator for labor with food and drink cost."}},{"@type":"Question","name":"Are the numbers I type stored or sent?","acceptedAnswer":{"@type":"Answer","text":"No. The page runs in your browser. Nothing you type is stored or sent."}}]}</script>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><img src="favicon.svg" width="34" height="34" alt="">ClearDesk IQ</p>
+        <p><strong style="color:#fff">No subscription. Pay once, it's yours to keep.</strong> A business money-and-time tool for small businesses on Windows: run quotes, jobs, invoices and profit from one place.</p>
+        <p class="small" style="color:#9fb4c7">For contractors: Windows 10 and 11 &middot; $79.99 one time on the Microsoft Store<br>Restaurant Edition: on the Microsoft Store</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="contractors/index.html">For contractors</a></li>
+          <li><a href="restaurants/index.html">For restaurants</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="who-its-for.html">Who it's for</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="calculators/index.html">All free calculators</a></li>
+          <li><a href="markup-vs-margin-calculator.html">Free markup vs margin calculator</a></li>
+          <li><a href="food-cost-calculator.html">Free food cost calculator</a></li>
+          <li><a href="food-cost-variance-calculator.html">Free food cost variance calculator</a></li>
+          <li><a href="subscription-cost-calculator.html">Free subscription vs one-time cost calculator</a></li>
+          <li><a href="prime-cost-calculator.html">Free prime cost calculator</a></li>
+          <li><a href="job-profitability-calculator.html">Free job profitability calculator</a></li>
+          <li><a href="estimate-vs-actual-job-profit-calculator.html">Free estimate vs actual job cost calculator</a></li>
+          <li><a href="change-order-price-calculator.html">Free change order pricing calculator</a></li>
+          <li><a href="contractor-hourly-rate-calculator.html">Free contractor hourly rate calculator</a></li>
+          <li><a href="food-truck-break-even-calculator.html">Free food truck break-even calculator</a></li>
+          <li><a href="menu-price-calculator.html">Free menu price calculator</a></li>
+
+        </ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="help/index.html">Help center</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact &amp; support</a></li>
+        </ul>
+        <h2 style="margin-top:22px">Guides</h2>
+        <ul><li><a href="job-costing-app-no-monthly-fee.html">Job costing app with no monthly fee</a></li><li><a href="spreadsheets-vs-job-profit-app.html">Spreadsheets vs a job profit app</a></li><li><a href="subscription-field-service-vs-one-time-windows-app.html">Subscription software vs a one-time Windows app</a></li><li><a href="trades/plumbers.html">Plumbers</a></li><li><a href="trades/electricians.html">Electricians</a></li><li><a href="trades/painters.html">Painters</a></li><li><a href="trades/handymen.html">Handymen</a></li><li><a href="trades/remodelers.html">Remodelers</a></li><li><a href="trades/landscapers.html">Landscapers</a></li></ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="custom-software.html">Custom software for your business</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=rest-calc-food-variance" rel="noopener">Get it on the Microsoft Store</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-fine">ClearDesk IQ helps you run the business side of your work. It is not tax, legal or accounting advice. Screens show fictional example data. Microsoft, Windows and Microsoft Store are trademarks of the Microsoft group of companies. &copy; 2026 ClearDesk IQ.</p>
+  </div>
+</footer>
+<script src="assets/js/tools.js" defer></script>
+<script src="assets/js/pc-handoff.js?v=3" defer></script>
+</body>
+</html>
