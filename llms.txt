@@ -50,8 +50,12 @@
 
 ## Custom software
 
-- [Custom software for your business](https://cleardeskiq.com/custom-software.html): custom software for one small business (scheduling and dispatch, quotes, job tracking, inventory, customer request pages) from the team that makes ClearDesk IQ. Free written look at how the business works (questionnaire or screen recording, no calls), fixed written quote, build, test on real examples, handover. Founding-client price: Single-Workflow App $2,500 for agreements signed by January 31, 2027; from February 1, 2027 it starts at $3,500. 50% deposit, scope in writing, the client owns their data. Contact: cleardeskiq@outlook.com.
-- ClearDesk IQ Setup ($399 one-time, fixed scope, app sold separately): the team enters company details, tax and margin defaults and up to 75 records in total (ingredients, recipes and menu items, or customers and open jobs) from the client's files and delivers a ready workspace to restore, plus a short screen recording. 5 business days after complete intake. See https://cleardeskiq.com/custom-software.html#options.
+- [Custom software for your business](https://cleardeskiq.com/custom-software.html): setup and custom software options from the team that makes ClearDesk IQ.
+- ClearDesk IQ app: $79.99 one time on the Microsoft Store. No subscription. Pay once, it's yours to keep.
+- ClearDesk IQ Setup: $399 one time, for 2-3 person businesses. The team sets up ClearDesk IQ with the business's logo, company details and terms, services and price list, imported customer list, starter quotes and a walkthrough. Delivered as a setup file loaded into the app; for new installs only, as a fresh start. Once loaded, the data stays on the user's PC. App sold separately. Final sale once work begins.
+- Office Setup: $1,199 one time, for 4-20 person businesses. Everything in ClearDesk IQ Setup, plus setup on more PCs (office plus field laptops), a bigger data import and staff training. Final sale once work begins.
+- Built from scratch: quote only, from $2,500, for when ClearDesk IQ can't be the base. A fixed written quote comes before any work.
+- How to buy a setup: 1) fill out the short questionnaire at https://cleardeskiq.com/setup-questionnaire.html; 2) the team confirms the fit and sends a secure Stripe payment link; 3) install the app from the Microsoft Store; 4) the team sends the setup file and walks the customer through it. Contact: cleardeskiq@outlook.com.
 
 ## Help and questions
 

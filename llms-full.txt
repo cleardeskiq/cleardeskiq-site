@@ -116,11 +116,14 @@ No. ClearDesk IQ is a Windows PC app only.
 All questions
 Custom software
 Need software built around how your business works?
-The team behind ClearDesk IQ also builds custom software for single businesses: scheduling and dispatch, quotes, job tracking, inventory and customer request pages. You get a fixed written quote before any work starts, and your data stays yours.
+We can set up ClearDesk IQ for your business so it is ready on day one: your details, services, prices and customers, delivered as a setup file you load into the app. When ClearDesk IQ can't be the base, we build from scratch, with a fixed written quote before any work starts. Your data stays yours.
 See custom software
-Founding-client price
-Single-Workflow App: $2,500 for agreements signed by January 31, 2027. From February 1, 2027, a Single-Workflow App starts at $3,500.
-Larger systems are quoted from a written scope.
+Setup options
+ClearDesk IQ app, $79.99 one time on the Microsoft Store.
+ClearDesk IQ Setup, $399, for 2-3 person businesses: your logo, details, terms, services, price list, customer list, starter quotes and a walkthrough.
+Office Setup, $1,199, for 4-20 person businesses: everything in Setup, plus more PCs, a bigger data import and staff training.
+Built from scratch: quote only, from $2,500, when ClearDesk IQ can't be the base.
+Setup prices are one time and final sale once work begins. A fixed written quote comes before any custom build.
 No subscription. Pay once, it's yours to keep.
 Buy ClearDesk IQ once on the Microsoft Store and run quotes, jobs, invoices and job profit on your own PC. See the current price on the Store page.
 Start free trial on the Microsoft Store Send to my PC: free trial
@@ -588,11 +591,17 @@ Sold and installed through the Microsoft Store
 
 ===== https://cleardeskiq.com/custom-software.html
 Home / Custom software
-Custom software · Founding-client price until January 31, 2027
+No subscription. Pay once, it's yours to keep.
+ClearDesk IQ Setup from $399 · Custom builds quoted in writing
 Custom software for your business
 Software built around how your business already works, from the team that makes ClearDesk IQ. A fixed written quote before any work starts, and your data stays yours.
 Email cleardeskiq@outlook.com How it works
-Everything happens in writing: a short questionnaire or a screen recording of how you work. No calls needed.
+Everything happens in writing: start with a short questionnaire about your business.
+ClearDesk IQ app: $79.99 one time, on the Microsoft Store.
+ClearDesk IQ Setup: $399 one time, for 2-3 person businesses. Your logo, company details and terms; your services and price list; your customer list imported; starter quotes; a walkthrough. Delivered as a setup file you load into the app. For new installs only, as a fresh start. Once loaded, your data stays on your PC. Final sale once work begins. App sold separately.
+Office Setup: $1,199 one time, for 4-20 person businesses. Everything in ClearDesk IQ Setup, plus setup on more PCs (office plus field laptops), a bigger data import and staff training. Final sale once work begins.
+Built from scratch: quote only, from $2,500, for when ClearDesk IQ can't be the base. A fixed written quote comes before any work.
+How to buy a setup: 1. Fill out the short questionnaire (https://cleardeskiq.com/setup-questionnaire.html). 2. We confirm the fit and send a secure Stripe payment link. 3. Install the app from the Microsoft Store. 4. We send your setup file and walk you through it.
 What we build
 One business, one process, done properly
 For work that now runs on paper, texts, whiteboards or tangled spreadsheets.
@@ -607,7 +616,7 @@ What is on the shelf or the truck, and when to reorder.
 Customer request pages
 Customers request service or check the status of a request.
 Start from ClearDesk IQ
-Use our own Windows app as the starting point and shape it to your workflow, or start from a blank page.
+Most small businesses are best served by ClearDesk IQ with our Setup. We build from scratch only when it can't be the base.
 How it works
 From a written look to handover
 A free written look at how you work
@@ -624,10 +633,10 @@ Proof that we ship
 ClearDesk IQ is our own software, live on the Microsoft Store
 We designed, built and released ClearDesk IQ ourselves: a Windows app for quotes, jobs, invoices, hours and profit, sold in a Contractor Edition and a Restaurant Edition. It is the work you can check for yourself before you hire us.
 Contractor Edition in the Store Restaurant Edition in the Store
-Founding-client price
-$2,500
-Single-Workflow App, for agreements signed by January 31, 2027
-From February 1, 2027, a Single-Workflow App starts at $3,500.
+Built from scratch
+from $2,500
+Quote only, for when ClearDesk IQ can't be the base
+A fixed written quote comes before any work starts.
 A Single-Workflow App covers one process end to end, such as quote to invoice or job scheduling, as set out in your written scope. Larger systems with several linked processes, roles, reports or a customer view are quoted from a written scope. Your written quote confirms the price before any work starts.
 Terms
 50% deposit to start , 50% on your approval before handover.
