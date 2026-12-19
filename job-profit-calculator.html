@@ -1,12 +1,234 @@
 <!doctype html>
-<html lang="en-US">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Job Profitability Calculator | ClearDesk IQ</title>
-<link rel="canonical" href="https://cleardeskiq.com/job-profitability-calculator.html">
-<meta name="robots" content="noindex, follow">
-<meta http-equiv="refresh" content="0; url=job-profitability-calculator.html">
+<title>Job Profit Calculator for Contractor Job Costing | ClearDesk IQ</title>
+<meta name="description" content="Free job profit calculator for contractor job costing: contract price, materials, labor hours x rate, subs and other costs give profit, margin % and break-even.">
+<meta name="theme-color" content="#10273f">
+<meta name="msvalidate.01" content="86BB0DA1C3A9B38085B1FF7E469B3E65" />
+<link rel="canonical" href="https://cleardeskiq.com/job-profit-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ClearDesk IQ">
+<meta property="og:title" content="Job Profit Calculator for Contractor Job Costing | ClearDesk IQ">
+<meta property="og:description" content="Free job profit calculator for contractor job costing: contract price, materials, labor hours x rate, subs and other costs give profit, margin % and break-even.">
+<meta property="og:url" content="https://cleardeskiq.com/job-profit-calculator.html">
+<meta property="og:image" content="https://cleardeskiq.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ClearDesk IQ: run your whole business from one place. One payment, no monthly fees.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){var u=navigator.userAgent||"";if(/Android|iPhone|iPad|iPod|Mobile|Silk|Kindle/i.test(u)||(navigator.maxTouchPoints>1&&/Macintosh/.test(u)))document.documentElement.classList.add("is-phone")})()</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Job Profit Calculator","description":"Free contractor job costing calculator: contract price, materials, labor, subcontractors and other costs give job profit, margin % and the break-even price.","url":"https://cleardeskiq.com/job-profit-calculator.html","applicationCategory":"BusinessApplication","operatingSystem":"Any modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"ClearDesk IQ","url":"https://cleardeskiq.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cleardeskiq.com/"},{"@type":"ListItem","position":2,"name":"Job profit calculator","item":"https://cleardeskiq.com/job-profit-calculator.html"}]}</script>
 </head>
-<body><p>This calculator is now at <a href="job-profitability-calculator.html">Job Profitability Calculator</a>.</p></body>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="logo" href="index.html" aria-label="ClearDesk IQ home"><img src="favicon.svg" width="34" height="34" alt="">ClearDesk <span class="iq">IQ</span></a>
+    <nav class="nav" aria-label="Main"><a href="contractors/index.html">Contractors</a><a href="restaurants/index.html">Restaurants</a><a href="calculators/index.html">Free calculators</a><a href="pricing.html">Pricing</a><a href="help/index.html">Help</a></nav>
+    <a class="button button-store button-sm header-cta" href="https://apps.microsoft.com/detail/9PL41B197M7R?cid=web-calc-job" rel="noopener">Get it on the Microsoft Store</a>
+    <details class="menu">
+      <summary aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</summary>
+      <nav class="menu-panel" aria-label="Mobile"><a href="contractors/index.html">Contractors</a><a href="restaurants/index.html">Restaurants</a><a href="calculators/index.html">Free calculators</a><a href="pricing.html">Pricing</a><a href="help/index.html">Help</a><a href="download.html">Download</a><a href="contact.html">Contact &amp; support</a><a class="button button-store button-sm" href="https://apps.microsoft.com/detail/9PL41B197M7R?cid=web-calc-job" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Get it on the Microsoft Store</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head">
+  <div class="container">
+    <p class="crumbs"><a href="index.html">Home</a> / <a href="contractors/index.html">Contractors</a> / Job profit calculator</p>
+    <h1>Job Profit Calculator for Contractor Job Costing</h1>
+    <p class="lead">Enter the contract price and what the job costs you: materials, labor hours times your labor rate, subcontractors and other costs. You get the job profit in dollars, the margin %, and the break-even price where the job stops losing money. Free, runs in your browser, no sign-up.</p>
+  </div>
+</section>
+<section class="block">
+  <div class="container">
+    <form id="jp-form" class="calc" onsubmit="return false">
+      <div class="card">
+        <h2 class="h-sm">Your job</h2>
+        <div class="fields">
+          <div class="field"><label for="jp-price">Contract price ($)</label><input id="jp-price" type="number" inputmode="decimal" min="0" step="any" value="12000"></div>
+          <div class="field"><label for="jp-materials">Materials ($)</label><input id="jp-materials" type="number" inputmode="decimal" min="0" step="any" value="3800"></div>
+          <div class="field"><label for="jp-hours">Labor hours</label><input id="jp-hours" type="number" inputmode="decimal" min="0" step="any" value="64"></div>
+          <div class="field"><label for="jp-rate">Labor cost per hour ($)</label><input id="jp-rate" type="number" inputmode="decimal" min="0" step="any" value="45"></div>
+          <div class="field"><label for="jp-subs">Subcontractors ($)</label><input id="jp-subs" type="number" inputmode="decimal" min="0" step="any" value="1500"></div>
+          <div class="field"><label for="jp-other">Other costs: permits, rentals, dump fees ($)</label><input id="jp-other" type="number" inputmode="decimal" min="0" step="any" value="420"></div>
+        </div>
+      </div>
+      <div class="card" aria-live="polite">
+        <h2 class="h-sm">What the job keeps</h2>
+        <p class="small" style="margin:0">Job profit</p>
+        <p class="result-big" id="jp-profit">$3,400.00</p>
+        <p><span class="flag good" id="jp-flag">Profit</span> &nbsp;Margin <strong id="jp-margin">28.3%</strong></p>
+        <ul class="result-list">
+          <li><span>Labor (hours &times; rate)</span><strong id="jp-labor">$2,880.00</strong></li>
+          <li><span>Total job cost</span><strong id="jp-total">$8,600.00</strong></li>
+          <li><span>Markup on cost</span><strong id="jp-markup">39.5%</strong></li>
+          <li><span>Break-even price</span><strong id="jp-be">$8,600.00</strong></li>
+        </ul>
+        <div id="jp-msgs" class="msgs small" role="status"></div>
+        <p class="small" style="margin-top:12px">Runs in your browser. Nothing you type is stored or sent. Example numbers are fictional.</p>
+      </div>
+    </form>
+
+    <div class="side-cta" style="margin:28px 0">
+      <p style="margin:0 0 6px"><strong>No subscription. Pay once, it's yours to keep.</strong></p>
+      <p class="small" style="margin:0 0 12px">ClearDesk IQ Contractor Edition is a Windows app that runs estimates, jobs, invoices and job costs in one place, and shows each job's real profit against the estimate as the costs come in.</p>
+      <a class="button button-store button-sm" href="https://apps.microsoft.com/detail/9PL41B197M7R?cid=web-calc-job" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Free trial on your PC</a>
+    </div>
+  </div>
+</section>
+
+<section class="block soft">
+  <div class="container narrow prose">
+    <h2>How to use the job profit calculator</h2>
+    <ol>
+      <li>Enter the contract price you charge the customer.</li>
+      <li>Enter the job's costs: materials, labor hours and what an hour of labor costs you (wages plus payroll costs), subcontractors, and anything else the job alone needs.</li>
+      <li>Read the profit, the margin and the break-even price. Use it before you bid, or after the job with the actual costs.</li>
+    </ol>
+    <h2>How the numbers work</h2>
+    <ul>
+      <li><strong>Labor</strong> = labor hours &times; labor cost per hour.</li>
+      <li><strong>Total job cost</strong> = materials + labor + subcontractors + other costs.</li>
+      <li><strong>Job profit</strong> = contract price &minus; total job cost.</li>
+      <li><strong>Margin %</strong> = job profit &divide; contract price &times; 100.</li>
+      <li><strong>Markup on cost</strong> = job profit &divide; total job cost &times; 100.</li>
+      <li><strong>Break-even price</strong> = total job cost. Charge less and the job loses money.</li>
+    </ul>
+    <h2>Worked example: a bathroom remodel</h2>
+    <div class="table-wrap"><table class="geo-table">
+      <thead><tr><th>Line</th><th>Amount</th></tr></thead>
+      <tbody>
+        <tr><td>Contract price</td><td>$12,000</td></tr>
+        <tr><td>Materials</td><td>$3,800</td></tr>
+        <tr><td>Labor: 64 hours &times; $45</td><td>$2,880</td></tr>
+        <tr><td>Subcontractors (plumber)</td><td>$1,500</td></tr>
+        <tr><td>Other costs (permit, dumpster)</td><td>$420</td></tr>
+        <tr><td><strong>Total job cost</strong></td><td><strong>$8,600</strong></td></tr>
+        <tr><td><strong>Job profit</strong></td><td><strong>$3,400</strong></td></tr>
+      </tbody>
+    </table></div>
+    <p>The margin is $3,400 &divide; $12,000 = 28.3%. The markup on cost is $3,400 &divide; $8,600 = 39.5%. The break-even price is $8,600. If labor runs 20 hours over (84 hours), labor becomes $3,780, total cost $9,500, and the profit drops to $2,500, a 20.8% margin.</p>
+    <p>This page leaves out company overhead (office, truck, insurance) so you see job profit on its own. To spread overhead over the job and price for a target margin, use the <a href="job-profitability-calculator.html">job profitability calculator</a>.</p>
+    <p class="small">Estimates only, from the numbers you enter. Not tax, legal or accounting advice.</p>
+  </div>
+</section>
+<section class="block soft calc-faq-wrap">
+  <div class="container narrow prose calc-faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>How do I calculate profit on a job?</summary><p>Add up the job's costs (materials, labor, subcontractors and other costs) and subtract the total from the contract price. A $12,000 job with $8,600 of costs makes $3,400.</p></details>
+    <details><summary>What is job costing for contractors?</summary><p>Job costing means tracking every cost against the job it belongs to, so you know what each job really made. This calculator does it for one job at a time.</p></details>
+    <details><summary>What is the difference between margin and markup?</summary><p>Margin is profit divided by the price. Markup is profit divided by the cost. The example job has a 28.3% margin and a 39.5% markup. The <a href="markup-vs-margin-calculator.html">markup vs margin calculator</a> converts one to the other.</p></details>
+    <details><summary>What is the break-even price?</summary><p>The price where the job makes $0: the total job cost. Below it the job loses money.</p></details>
+    <details><summary>What labor rate should I use?</summary><p>Use what an hour of labor costs you, including payroll taxes and benefits, not the rate you bill. If you need a billing rate, the <a href="contractor-hourly-rate-calculator.html">contractor hourly rate calculator</a> works it out.</p></details>
+    <details><summary>What if the contract price is 0?</summary><p>The profit shows as a loss equal to the total cost, and margin shows n/a because it divides by the price. The break-even price still shows what you need to charge.</p></details>
+    <details><summary>Are the numbers I type stored or sent?</summary><p>No. The page runs in your browser. Nothing you type is stored or sent.</p></details>
+  </div>
+</section>
+<section class="block tight calc-related">
+  <div class="container">
+    <p class="small"><strong>Related free calculators:</strong> <a href="job-profitability-calculator.html">Job profitability calculator with overhead</a> &middot; <a href="estimate-vs-actual-job-profit-calculator.html">Estimate vs actual job cost calculator</a> &middot; <a href="change-order-price-calculator.html">Change order pricing calculator</a> &middot; <a href="contractor-hourly-rate-calculator.html">Contractor hourly rate calculator</a> &middot; <a href="calculators/index.html">All free calculators</a></p>
+  </div>
+</section>
+</main>
+<script>
+/* CALC-START */
+function jpNum(v){var s=String(v==null?"":v).trim();if(s==="")return 0;var n=Number(s);return isFinite(n)&&n>=0?n:NaN;}
+function jobCalc(i){
+  var msgs=[],f={};
+  ["price","materials","hours","rate","subs","other"].forEach(function(k){f[k]=jpNum(i[k]);if(isNaN(f[k])){msgs.push("Use 0 or more for "+k+".");f[k]=0;}});
+  var labor=f.hours*f.rate,total=f.materials+labor+f.subs+f.other,profit=f.price-total;
+  var margin=f.price>0?profit/f.price*100:null,markup=total>0?profit/total*100:null;
+  if(f.price<=0)msgs.push("Enter a contract price above $0 to see the margin.");
+  return {labor:labor,total:total,profit:profit,margin:margin,markup:markup,breakEven:total,msgs:msgs};
+}
+/* CALC-END */
+(function(){
+  function g(id){return document.getElementById(id);}
+  function money(x){return (x<0?"-$":"$")+Math.abs(x).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function run(){
+    var r=jobCalc({price:g("jp-price").value,materials:g("jp-materials").value,hours:g("jp-hours").value,rate:g("jp-rate").value,subs:g("jp-subs").value,other:g("jp-other").value});
+    g("jp-profit").textContent=money(r.profit);
+    g("jp-margin").textContent=r.margin==null?"n/a":r.margin.toFixed(1)+"%";
+    g("jp-labor").textContent=money(r.labor);
+    g("jp-total").textContent=money(r.total);
+    g("jp-markup").textContent=r.markup==null?"n/a":r.markup.toFixed(1)+"%";
+    g("jp-be").textContent=money(r.breakEven);
+    var f=g("jp-flag");
+    if(r.profit<0){f.className="flag bad";f.textContent="Loss";}
+    else if(r.profit===0){f.className="flag thin";f.textContent="Break-even";}
+    else{f.className="flag good";f.textContent="Profit";}
+    var m=g("jp-msgs");m.textContent="";r.msgs.forEach(function(t){var p=document.createElement("p");p.style.margin="4px 0";p.textContent=t;m.appendChild(p);});
+  }
+  g("jp-form").addEventListener("input",run);
+  run();
+})();
+</script>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><img src="favicon.svg" width="34" height="34" alt="">ClearDesk IQ</p>
+        <p><strong style="color:#fff">No subscription. Pay once, it's yours to keep.</strong> A business money-and-time tool for small businesses on Windows: run quotes, jobs, invoices and profit from one place.</p>
+        <p class="small" style="color:#9fb4c7">For contractors: Windows 10 and 11 &middot; $79.99 one time on the Microsoft Store<br>Restaurant Edition: on the Microsoft Store</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="contractors/index.html">For contractors</a></li>
+          <li><a href="restaurants/index.html">For restaurants</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="who-its-for.html">Who it's for</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="calculators/index.html">All free calculators</a></li>
+          <li><a href="markup-vs-margin-calculator.html">Free markup vs margin calculator</a></li>
+          <li><a href="food-cost-calculator.html">Free food cost calculator</a></li>
+          <li><a href="food-cost-variance-calculator.html">Free food cost variance calculator</a></li>
+          <li><a href="subscription-cost-calculator.html">Free subscription vs one-time cost calculator</a></li>
+          <li><a href="prime-cost-calculator.html">Free prime cost calculator</a></li>
+          <li><a href="job-profitability-calculator.html">Free job profitability calculator</a></li>
+          <li><a href="estimate-vs-actual-job-profit-calculator.html">Free estimate vs actual job cost calculator</a></li>
+          <li><a href="change-order-price-calculator.html">Free change order pricing calculator</a></li>
+          <li><a href="contractor-hourly-rate-calculator.html">Free contractor hourly rate calculator</a></li>
+          <li><a href="food-truck-break-even-calculator.html">Free food truck break-even calculator</a></li>
+          <li><a href="menu-price-calculator.html">Free menu price calculator</a></li>
+          <li><a href="plate-cost-calculator.html">Free plate cost calculator</a></li>
+          <li><a href="job-profit-calculator.html">Free job profit calculator</a></li>
+
+        </ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="help/index.html">Help center</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact &amp; support</a></li>
+        </ul>
+        <h2 style="margin-top:22px">Guides</h2>
+        <ul><li><a href="job-costing-app-no-monthly-fee.html">Job costing app with no monthly fee</a></li><li><a href="spreadsheets-vs-job-profit-app.html">Spreadsheets vs a job profit app</a></li><li><a href="subscription-field-service-vs-one-time-windows-app.html">Subscription software vs a one-time Windows app</a></li><li><a href="trades/plumbers.html">Plumbers</a></li><li><a href="trades/electricians.html">Electricians</a></li><li><a href="trades/painters.html">Painters</a></li><li><a href="trades/handymen.html">Handymen</a></li><li><a href="trades/remodelers.html">Remodelers</a></li><li><a href="trades/landscapers.html">Landscapers</a></li></ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="custom-software.html">Custom software for your business</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="https://apps.microsoft.com/detail/9PL41B197M7R?cid=web-calc-job" rel="noopener">Get it on the Microsoft Store</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-fine">ClearDesk IQ helps you run the business side of your work. It is not tax, legal or accounting advice. Screens show fictional example data. Microsoft, Windows and Microsoft Store are trademarks of the Microsoft group of companies. &copy; 2026 ClearDesk IQ.</p>
+  </div>
+</footer>
+</body>
 </html>

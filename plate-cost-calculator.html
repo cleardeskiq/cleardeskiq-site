@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plate Cost Calculator: Food Cost Percentage | ClearDesk IQ</title>
+<meta name="description" content="Free plate cost calculator and food cost percentage calculator. Add ingredients with qty, unit cost and yield; get food cost % and the price for your target.">
+<meta name="theme-color" content="#10273f">
+<meta name="msvalidate.01" content="86BB0DA1C3A9B38085B1FF7E469B3E65" />
+<link rel="canonical" href="https://cleardeskiq.com/plate-cost-calculator.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ClearDesk IQ">
+<meta property="og:title" content="Plate Cost Calculator: Food Cost Percentage | ClearDesk IQ">
+<meta property="og:description" content="Free plate cost calculator and food cost percentage calculator. Add ingredients with qty, unit cost and yield; get food cost % and the price for your target.">
+<meta property="og:url" content="https://cleardeskiq.com/plate-cost-calculator.html">
+<meta property="og:image" content="https://cleardeskiq.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ClearDesk IQ: run your whole business from one place. One payment, no monthly fees.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon.ico" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="stylesheet" href="assets/css/site.css">
+<script>(function(){var u=navigator.userAgent||"";if(/Android|iPhone|iPad|iPod|Mobile|Silk|Kindle/i.test(u)||(navigator.maxTouchPoints>1&&/Macintosh/.test(u)))document.documentElement.classList.add("is-phone")})()</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Plate Cost Calculator","description":"Free plate cost and food cost percentage calculator: ingredient qty, unit cost and yield give plate cost, food cost % and the price for a target food cost.","url":"https://cleardeskiq.com/plate-cost-calculator.html","applicationCategory":"BusinessApplication","operatingSystem":"Any modern web browser","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"publisher":{"@type":"Organization","name":"ClearDesk IQ","url":"https://cleardeskiq.com/"}}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://cleardeskiq.com/"},{"@type":"ListItem","position":2,"name":"Plate cost calculator","item":"https://cleardeskiq.com/plate-cost-calculator.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="container bar">
+    <a class="logo" href="index.html" aria-label="ClearDesk IQ home"><img src="favicon.svg" width="34" height="34" alt="">ClearDesk <span class="iq">IQ</span></a>
+    <nav class="nav" aria-label="Main"><a href="contractors/index.html">Contractors</a><a href="restaurants/index.html">Restaurants</a><a href="calculators/index.html">Free calculators</a><a href="pricing.html">Pricing</a><a href="help/index.html">Help</a></nav>
+    <a class="button button-store button-sm header-cta" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=web-calc-plate" rel="noopener">Get it on the Microsoft Store</a>
+    <details class="menu">
+      <summary aria-label="Open menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>Menu</summary>
+      <nav class="menu-panel" aria-label="Mobile"><a href="contractors/index.html">Contractors</a><a href="restaurants/index.html">Restaurants</a><a href="calculators/index.html">Free calculators</a><a href="pricing.html">Pricing</a><a href="help/index.html">Help</a><a href="download.html">Download</a><a href="contact.html">Contact &amp; support</a><a class="button button-store button-sm" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=web-calc-plate" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Get it on the Microsoft Store</a></nav>
+    </details>
+  </div>
+</header>
+<main id="main">
+
+<section class="page-head">
+  <div class="container">
+    <p class="crumbs"><a href="index.html">Home</a> / <a href="restaurants/index.html">Restaurants</a> / Plate cost calculator</p>
+    <h1>Plate Cost Calculator and Food Cost Percentage Calculator</h1>
+    <p class="lead">Enter each ingredient on the plate with the amount used, what one unit costs you and its yield. You get the plate cost, the food cost percentage at your menu price, and the price that hits your target food cost %. Free, runs in your browser, no sign-up.</p>
+  </div>
+</section>
+<section class="block">
+  <div class="container">
+    <form id="pc-form" onsubmit="return false">
+      <div class="calc">
+        <div class="card">
+          <h2 class="h-sm">Your dish</h2>
+          <div class="fields">
+            <div class="field"><label for="pc-price">Menu price ($)</label><input id="pc-price" type="number" inputmode="decimal" min="0" step="any" value="15"></div>
+            <div class="field"><label for="pc-target">Target food cost (%)</label><input id="pc-target" type="number" inputmode="decimal" min="0" max="99" step="any" value="28"></div>
+          </div>
+          <p class="small" style="margin:6px 0 0">Unit cost is what you pay for one unit you measure in (one oz, one slice, one each). Yield % is the share you keep after trim, bones, cooking loss or waste. Leave yield at 100 if nothing is lost.</p>
+        </div>
+        <div class="card" aria-live="polite">
+          <h2 class="h-sm">What one plate costs</h2>
+          <p class="small" style="margin:0">Plate cost</p>
+          <p class="result-big" id="pc-plate">$4.90</p>
+          <p><span class="flag thin" id="pc-flag">Above target</span></p>
+          <ul class="result-list">
+            <li><span>Food cost %</span><strong id="pc-pct">32.7%</strong></li>
+            <li><span>Gross profit per plate</span><strong id="pc-profit">$10.10</strong></li>
+            <li><span>Suggested price at your target</span><strong id="pc-suggest">$17.50</strong></li>
+          </ul>
+          <div id="pc-msgs" class="msgs small" role="status"></div>
+          <p class="small" style="margin-top:12px">Runs in your browser. Nothing you type is stored or sent. Example numbers are fictional.</p>
+        </div>
+      </div>
+      <div class="card" style="margin-top:24px">
+        <h2 class="h-sm">Ingredients</h2>
+        <div class="ing-head pc-grid" aria-hidden="true"><span>Ingredient</span><span>Qty used</span><span>Unit cost ($)</span><span>Yield %</span><span>Line cost</span></div>
+        <div id="pc-rows"></div>
+        <p style="margin-top:14px"><button type="button" class="button button-ghost button-sm" id="pc-add">Add an ingredient</button></p>
+      </div>
+    </form>
+
+    <div class="side-cta" style="margin:28px 0">
+      <p style="margin:0 0 6px"><strong>No subscription. Pay once, it's yours to keep.</strong></p>
+      <p class="small" style="margin:0 0 12px">ClearDesk IQ Restaurant Edition is a Windows app that keeps recipe and plate costs, food cost %, prime cost and vendor prices for your restaurant in one place, and flags a dish when a supplier price pushes it over target.</p>
+      <a class="button button-store button-sm" href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=web-calc-plate" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 5.5l7.5-1v7H3zM12 4.3L21 3v8.5h-9zM3 13h7.5v7L3 19zM12 13h9v8l-9-1.3z"/></svg>Free trial on your PC</a>
+    </div>
+  </div>
+</section>
+
+<section class="block soft">
+  <div class="container narrow prose">
+    <h2>How to use the plate cost calculator</h2>
+    <ol>
+      <li>Enter your menu price and the food cost % you aim for.</li>
+      <li>Add one row per ingredient on the plate: the amount used, the cost of one unit, and the yield %.</li>
+      <li>Read the plate cost, the food cost %, and the suggested price for your target.</li>
+    </ol>
+    <h2>How the numbers work</h2>
+    <ul>
+      <li><strong>Line cost</strong> = qty used &times; unit cost &divide; (yield % &divide; 100).</li>
+      <li><strong>Plate cost</strong> = the sum of all line costs.</li>
+      <li><strong>Food cost %</strong> = plate cost &divide; menu price &times; 100.</li>
+      <li><strong>Gross profit per plate</strong> = menu price &minus; plate cost.</li>
+      <li><strong>Suggested price</strong> = plate cost &divide; (target food cost % &divide; 100), rounded up to the next cent.</li>
+    </ul>
+    <h2>Worked example: a cheeseburger with fries</h2>
+    <div class="table-wrap"><table class="geo-table">
+      <thead><tr><th>Ingredient</th><th>Qty used</th><th>Unit cost</th><th>Yield</th><th>Line cost</th></tr></thead>
+      <tbody>
+        <tr><td>Ground beef</td><td>6 oz</td><td>$0.40 per oz</td><td>75%</td><td>$3.20</td></tr>
+        <tr><td>Bun</td><td>1 each</td><td>$0.45</td><td>100%</td><td>$0.45</td></tr>
+        <tr><td>Cheese</td><td>1 slice</td><td>$0.25</td><td>100%</td><td>$0.25</td></tr>
+        <tr><td>Lettuce and tomato</td><td>2 oz</td><td>$0.16 per oz</td><td>80%</td><td>$0.40</td></tr>
+        <tr><td>Fries</td><td>5 oz</td><td>$0.12 per oz</td><td>100%</td><td>$0.60</td></tr>
+      </tbody>
+    </table></div>
+    <p>The plate cost is $4.90. At a $15.00 menu price the food cost is $4.90 &divide; $15.00 = 32.7%, and the plate keeps $10.10 gross profit. To hit a 28% target, the price is $4.90 &divide; 0.28 = $17.50. The beef line shows why yield matters: 6 oz at $0.40 is $2.40 raw, but at 75% yield it costs $3.20.</p>
+    <p class="small">Estimates only, from the numbers you enter. Not tax, legal or accounting advice.</p>
+  </div>
+</section>
+<section class="block soft calc-faq-wrap">
+  <div class="container narrow prose calc-faq">
+    <h2>Frequently asked questions</h2>
+    <details><summary>How do I calculate plate cost?</summary><p>Multiply the amount of each ingredient by its cost per unit, divide by its yield (as a decimal), then add up every line. That total is what one plate costs you in food.</p></details>
+    <details><summary>How do I calculate food cost percentage?</summary><p>Divide the plate cost by the menu price and multiply by 100. A $4.90 plate sold at $15.00 is a 32.7% food cost.</p></details>
+    <details><summary>What is yield % and why does it matter?</summary><p>Yield is the share of what you buy that ends up on the plate after trimming, cooking loss or waste. If you lose a quarter of the beef, the yield is 75%, and every ounce served costs a third more than the raw price.</p></details>
+    <details><summary>How do I find the unit cost?</summary><p>Divide the price you paid by the number of units in the pack. A 10 lb case of beef at $64 is $6.40 per lb, or $0.40 per oz. Use the same unit for the qty used.</p></details>
+    <details><summary>What price should I charge for my target food cost?</summary><p>Divide the plate cost by your target as a decimal. A $4.90 plate at a 28% target needs a $17.50 price. The calculator rounds up to the next cent.</p></details>
+    <details><summary>What happens if I leave the menu price at 0?</summary><p>Food cost % and gross profit need a price, so they show n/a. The plate cost and the suggested price at your target still work.</p></details>
+    <details><summary>Are the numbers I type stored or sent?</summary><p>No. The page runs in your browser. Nothing you type is stored or sent.</p></details>
+  </div>
+</section>
+<section class="block tight calc-related">
+  <div class="container">
+    <p class="small"><strong>Related free calculators:</strong> <a href="food-cost-calculator.html">Food cost calculator with pack sizes and units</a> &middot; <a href="menu-price-calculator.html">Menu price calculator</a> &middot; <a href="prime-cost-calculator.html">Prime cost calculator</a> &middot; <a href="food-cost-variance-calculator.html">Food cost variance calculator</a> &middot; <a href="calculators/index.html">All free calculators</a></p>
+  </div>
+</section>
+</main>
+<style>
+@media(min-width:760px){.pc-grid{grid-template-columns:2fr 1fr 1fr 1fr 1fr}}
+.pc-line{font-weight:700;font-variant-numeric:tabular-nums;min-height:44px;display:flex;align-items:center}
+</style>
+<script>
+/* CALC-START */
+function pcNum(v){var s=String(v==null?"":v).trim();if(s==="")return {v:0,blank:true,ok:true};var n=Number(s);return {v:n,blank:false,ok:isFinite(n)&&n>=0};}
+function pcCeilCent(x){return Math.ceil(Math.round(x*1e6)/1e4)/100;}
+function plateCalc(price,target,rows){
+  var msgs=[],plate=0,lines=[];
+  rows.forEach(function(r,i){
+    var q=pcNum(r.qty),c=pcNum(r.cost),y=pcNum(r.yield);
+    var yv=y.blank?100:y.v;
+    if(q.blank&&c.blank){lines.push(null);return;}
+    if(!q.ok||!c.ok){msgs.push("Row "+(i+1)+": use 0 or more for qty and unit cost.");lines.push(null);return;}
+    if(!y.ok||yv<=0||yv>100){msgs.push("Row "+(i+1)+": yield must be above 0 and at most 100.");lines.push(null);return;}
+    var line=q.v*c.v/(yv/100);lines.push(line);plate+=line;
+  });
+  var p=pcNum(price),t=pcNum(target);
+  var pct=null,profit=null,suggest=null;
+  if(!p.ok)msgs.push("Menu price must be 0 or more.");
+  else if(p.v>0){pct=plate/p.v*100;profit=p.v-plate;}
+  else msgs.push("Enter a menu price above $0 to see food cost % and profit.");
+  if(!t.ok||t.v<=0||t.v>=100)msgs.push("Target food cost must be above 0% and below 100%.");
+  else suggest=pcCeilCent(plate/(t.v/100));
+  return {plate:plate,lines:lines,pct:pct,profit:profit,suggest:suggest,target:(t.ok?t.v:null),msgs:msgs};
+}
+/* CALC-END */
+(function(){
+  var rowsEl=document.getElementById("pc-rows"),n=0;
+  var start=[["Ground beef",6,0.40,75],["Bun",1,0.45,100],["Cheese",1,0.25,100],["Lettuce and tomato",2,0.16,80],["Fries",5,0.12,100],["","","",100]];
+  function money(x){return (x<0?"-$":"$")+Math.abs(x).toLocaleString("en-US",{minimumFractionDigits:2,maximumFractionDigits:2});}
+  function addRow(d){
+    n++;var id="pc-r"+n,div=document.createElement("div");div.className="ing-row pc-grid";
+    div.innerHTML='<div class="field"><label for="'+id+'-n">Ingredient '+n+'</label><input id="'+id+'-n" type="text" maxlength="40" placeholder="for example, chicken"></div>'+
+      '<div class="field"><label for="'+id+'-q">Qty used</label><input id="'+id+'-q" class="pc-q" type="number" inputmode="decimal" min="0" step="any"></div>'+
+      '<div class="field"><label for="'+id+'-c">Unit cost ($)</label><input id="'+id+'-c" class="pc-c" type="number" inputmode="decimal" min="0" step="any"></div>'+
+      '<div class="field"><label for="'+id+'-y">Yield %</label><input id="'+id+'-y" class="pc-y" type="number" inputmode="decimal" min="1" max="100" step="any"></div>'+
+      '<div class="field"><span class="small" style="display:block">Line cost</span><span class="pc-line">$0.00</span></div>';
+    rowsEl.appendChild(div);
+    var ins=div.querySelectorAll("input");ins[0].value=d[0];ins[1].value=d[1];ins[2].value=d[2];ins[3].value=d[3];
+  }
+  start.forEach(addRow);
+  document.getElementById("pc-add").addEventListener("click",function(){addRow(["","","",100]);});
+  function run(){
+    var rows=[].map.call(rowsEl.querySelectorAll(".ing-row"),function(r){return {qty:r.querySelector(".pc-q").value,cost:r.querySelector(".pc-c").value,yield:r.querySelector(".pc-y").value};});
+    var r=plateCalc(document.getElementById("pc-price").value,document.getElementById("pc-target").value,rows);
+    [].forEach.call(rowsEl.querySelectorAll(".pc-line"),function(el,i){el.textContent=r.lines[i]==null?"-":money(r.lines[i]);});
+    document.getElementById("pc-plate").textContent=money(r.plate);
+    document.getElementById("pc-pct").textContent=r.pct==null?"n/a":r.pct.toFixed(1)+"%";
+    document.getElementById("pc-profit").textContent=r.profit==null?"n/a":money(r.profit);
+    document.getElementById("pc-suggest").textContent=r.suggest==null?"n/a":money(r.suggest);
+    var f=document.getElementById("pc-flag");
+    if(r.pct==null||r.target==null){f.className="flag thin";f.textContent="Enter a price and target";}
+    else if(r.pct<=r.target+1e-9){f.className="flag good";f.textContent="At or under target";}
+    else{f.className="flag bad";f.textContent="Above target";}
+    var m=document.getElementById("pc-msgs");m.textContent="";r.msgs.forEach(function(t){var p=document.createElement("p");p.style.margin="4px 0";p.textContent=t;m.appendChild(p);});
+  }
+  document.getElementById("pc-form").addEventListener("input",run);
+  document.getElementById("pc-add").addEventListener("click",run);
+  run();
+})();
+</script>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><img src="favicon.svg" width="34" height="34" alt="">ClearDesk IQ</p>
+        <p><strong style="color:#fff">No subscription. Pay once, it's yours to keep.</strong> A business money-and-time tool for small businesses on Windows: run quotes, jobs, invoices and profit from one place.</p>
+        <p class="small" style="color:#9fb4c7">For contractors: Windows 10 and 11 &middot; $79.99 one time on the Microsoft Store<br>Restaurant Edition: on the Microsoft Store</p>
+      </div>
+      <div>
+        <h2>Product</h2>
+        <ul>
+          <li><a href="contractors/index.html">For contractors</a></li>
+          <li><a href="restaurants/index.html">For restaurants</a></li>
+          <li><a href="features.html">Features</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="who-its-for.html">Who it's for</a></li>
+          <li><a href="download.html">Download</a></li>
+          <li><a href="calculators/index.html">All free calculators</a></li>
+          <li><a href="markup-vs-margin-calculator.html">Free markup vs margin calculator</a></li>
+          <li><a href="food-cost-calculator.html">Free food cost calculator</a></li>
+          <li><a href="food-cost-variance-calculator.html">Free food cost variance calculator</a></li>
+          <li><a href="subscription-cost-calculator.html">Free subscription vs one-time cost calculator</a></li>
+          <li><a href="prime-cost-calculator.html">Free prime cost calculator</a></li>
+          <li><a href="job-profitability-calculator.html">Free job profitability calculator</a></li>
+          <li><a href="estimate-vs-actual-job-profit-calculator.html">Free estimate vs actual job cost calculator</a></li>
+          <li><a href="change-order-price-calculator.html">Free change order pricing calculator</a></li>
+          <li><a href="contractor-hourly-rate-calculator.html">Free contractor hourly rate calculator</a></li>
+          <li><a href="food-truck-break-even-calculator.html">Free food truck break-even calculator</a></li>
+          <li><a href="menu-price-calculator.html">Free menu price calculator</a></li>
+          <li><a href="plate-cost-calculator.html">Free plate cost calculator</a></li>
+          <li><a href="job-profit-calculator.html">Free job profit calculator</a></li>
+
+        </ul>
+      </div>
+      <div>
+        <h2>Help</h2>
+        <ul>
+          <li><a href="help/index.html">Help center</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="contact.html">Contact &amp; support</a></li>
+        </ul>
+        <h2 style="margin-top:22px">Guides</h2>
+        <ul><li><a href="job-costing-app-no-monthly-fee.html">Job costing app with no monthly fee</a></li><li><a href="spreadsheets-vs-job-profit-app.html">Spreadsheets vs a job profit app</a></li><li><a href="subscription-field-service-vs-one-time-windows-app.html">Subscription software vs a one-time Windows app</a></li><li><a href="trades/plumbers.html">Plumbers</a></li><li><a href="trades/electricians.html">Electricians</a></li><li><a href="trades/painters.html">Painters</a></li><li><a href="trades/handymen.html">Handymen</a></li><li><a href="trades/remodelers.html">Remodelers</a></li><li><a href="trades/landscapers.html">Landscapers</a></li></ul>
+      </div>
+      <div>
+        <h2>Company</h2>
+        <ul>
+          <li><a href="custom-software.html">Custom software for your business</a></li>
+          <li><a href="privacy.html">Privacy</a></li>
+          <li><a href="terms.html">Terms</a></li>
+          <li><a href="https://apps.microsoft.com/detail/9PFG9FDW352B?cid=web-calc-plate" rel="noopener">Get it on the Microsoft Store</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="footer-fine">ClearDesk IQ helps you run the business side of your work. It is not tax, legal or accounting advice. Screens show fictional example data. Microsoft, Windows and Microsoft Store are trademarks of the Microsoft group of companies. &copy; 2026 ClearDesk IQ.</p>
+  </div>
+</footer>
+</body>
+</html>
