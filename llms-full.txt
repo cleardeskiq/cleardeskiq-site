@@ -123,6 +123,7 @@ ClearDesk IQ app, $79.99 one time on the Microsoft Store.
 ClearDesk IQ Setup, $399, for 2-3 person businesses: your logo, details, terms, services, price list, customer list, starter quotes and a walkthrough.
 Office Setup, $1,199, for 4-20 person businesses: everything in Setup, plus more PCs, a bigger data import and staff training.
 Built from scratch: quote only, from $2,500, when ClearDesk IQ can't be the base.
+Free basic website included with every setup and custom build.
 Setup prices are one time and final sale once work begins. A fixed written quote comes before any custom build.
 No subscription. Pay once, it's yours to keep.
 Buy ClearDesk IQ once on the Microsoft Store and run quotes, jobs, invoices and job profit on your own PC. See the current price on the Store page.
@@ -601,6 +602,7 @@ ClearDesk IQ app: $79.99 one time, on the Microsoft Store.
 ClearDesk IQ Setup: $399 one time, for 2-3 person businesses. Your logo, company details and terms; your services and price list; your customer list imported; starter quotes; a walkthrough. Delivered as a setup file you load into the app. For new installs only, as a fresh start. Once loaded, your data stays on your PC. Final sale once work begins. App sold separately.
 Office Setup: $1,199 one time, for 4-20 person businesses. Everything in ClearDesk IQ Setup, plus setup on more PCs (office plus field laptops), a bigger data import and staff training. Final sale once work begins.
 Built from scratch: quote only, from $2,500, for when ClearDesk IQ can't be the base. A fixed written quote comes before any work.
+Free basic website: included at no extra charge with ClearDesk IQ Setup, Office Setup and builds from scratch. One page with business details, services or menu, photos, and call and email buttons. The customer supplies the content; a custom web address is optional and bought by the customer. Not included with the app on its own. Details: https://cleardeskiq.com/custom-software.html#free-website
 How to buy a setup: 1. Fill out the short questionnaire (https://cleardeskiq.com/setup-questionnaire.html). 2. We confirm the fit and send a secure Stripe payment link. 3. Install the app from the Microsoft Store. 4. We send your setup file and walk you through it.
 What we build
 One business, one process, done properly

@@ -57,7 +57,7 @@
     <p class="eyebrow">No subscription. Pay once, it's yours to keep.</p>
     <h1 style="margin-top:14px">ClearDesk IQ Setup questionnaire</h1>
     <p class="lead">Tell us about your business in a few minutes. We reply by email to confirm which setup fits, then send a secure Stripe payment link.</p>
-    <p class="small"><strong>ClearDesk IQ Setup, $399</strong> for 2-3 person businesses. <strong>Office Setup, $1,199</strong> for 4-20 person businesses. One time, final sale once work begins. The app ($79.99) is bought separately in the Microsoft Store. <a href="custom-software.html#options">What each setup includes</a>. <a href="setup-terms.html">See setup terms</a>.</p>
+    <p class="small"><strong>ClearDesk IQ Setup, $399</strong> for 2-3 person businesses. <strong>Office Setup, $1,199</strong> for 4-20 person businesses. One time, final sale once work begins. <strong>Both include a <a href="custom-software.html#free-website">free basic website</a>.</strong> The app ($79.99) is bought separately in the Microsoft Store. <a href="custom-software.html#options">What each setup includes</a>. <a href="setup-terms.html">See setup terms</a>.</p>
   </div>
 </section>
 
@@ -102,6 +102,16 @@
         <label for="q-records-other" style="font-weight:400;font-size:14.5px;color:var(--muted)">Anything to add (optional)</label>
         <input id="q-records-other" name="records_other" type="text">
       </fieldset>
+
+      <h2 class="h-sm">Your free website</h2>
+      <div class="field"><label for="q-website">Do you want the free basic website?</label>
+        <select id="q-website" name="website" required>
+          <option value="">Choose one</option>
+          <option>Yes, I have no website</option>
+          <option>Yes, to replace the one I have</option>
+          <option>No thanks</option>
+          <option>Not sure yet</option>
+        </select><p class="hint">Included with your setup. If you own a web address, add it in the services box above.</p></div>
 
       <h2 class="h-sm">Contact</h2>
       <div class="field"><label for="q-name">Contact name</label><input id="q-name" name="name" type="text" required autocomplete="name"></div>
@@ -153,6 +163,7 @@
       'Rough number of customers: '+v('q-customers'),
       'Wanted on quotes/invoices: '+(v('q-quotes')||'-'),
       'Records kept today: '+(rec.join(', ')||'-'),
+      'Free website: '+v('q-website'),
       'Contact name: '+v('q-name'),
       'Email: '+v('q-email')
     ].join('\r\n');
