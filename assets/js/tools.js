@@ -187,9 +187,54 @@
   msgBox('mm-msgs', msgs);  msgBox('mm-msgs', msgs);
   }
 
+  // ------------------------------------------------------------ food cost variance (actual vs recipe)
+  // Actual usage = opening stock + purchases - closing stock. Recipe (theoretical) cost = sum of
+  // recipe cost x units sold, taken from the Restaurant Edition or your own recipe sheet.
+  function foodVariance() {
+    var msgs = [];
+    var open = num('fv-open'), buy = num('fv-purch'), close = num('fv-close'), sales = num('fv-sales'), theo = num('fv-theo');
+    if (bad(open) || bad(buy) || bad(close) || bad(sales) || bad(theo)) msgs.push('Check the numbers. Use a point for decimals, such as 42.50.');
+    var ok = function (x) { return x !== null && !bad(x) && x >= 0; };
+    var all = ok(open) && ok(buy) && ok(close) && ok(sales) && ok(theo);
+    var actual = all ? open + buy - close : null;
+    if (all && actual < 0) msgs.push('Closing stock is higher than opening stock plus purchases, so actual usage is negative. Check the counts.');
+    setT('fv-actual', actual === null ? 'n/a' : money(actual));
+    var actPct = all && sales > 0 ? actual / sales * 100 : null;
+    setT('fv-actual-pct', actPct !== null ? pct(actPct) : (all && sales === 0 ? 'Enter food sales above $0' : 'n/a'));
+    var theoPct = ok(theo) && ok(sales) && sales > 0 ? theo / sales * 100 : null;
+    setT('fv-theo-pct', theoPct !== null ? pct(theoPct) : (ok(sales) && sales === 0 ? 'Enter food sales above $0' : 'n/a'));
+    var varD = all ? actual - theo : null;
+    setT('fv-variance', varD === null ? 'n/a' : money(varD));
+    var varP = varD !== null && theo > 0 ? varD / theo * 100 : null;
+    setT('fv-variance-pct', varP !== null ? pct(varP) : (all && theo === 0 ? 'Enter recipe cost above $0' : 'n/a'));
+    setT('fv-cta', varD === null ? 'Enter all five numbers to see the variance.' : (varD > 0 ? 'Actual food cost is ' + money(varD) + ' above what the recipes predict for this period. Look at waste, portions and unrecorded comps.' : 'Actual food cost is at or below the recipe prediction for this period.'));
+    msgBox('fv-msgs', msgs);
+  }
+
+  // ------------------------------------------------------------ subscription vs one-time cost
+  // Pure arithmetic on the numbers the user enters. No vendor prices are built in.
+  function subscriptionCost() {
+    var msgs = [];
+    var monthly = num('sc-monthly'), years = num('sc-years'), once = num('sc-once');
+    if (bad(monthly) || bad(years) || bad(once)) msgs.push('Check the numbers. Use a point for decimals, such as 49.99.');
+    if (years !== null && !bad(years) && (years <= 0 || years > 10)) msgs.push('Enter years from 1 to 10.');
+    var okM = monthly !== null && !bad(monthly) && monthly >= 0;
+    var okY = years !== null && !bad(years) && years > 0 && years <= 10;
+    var okO = once !== null && !bad(once) && once >= 0;
+    var subTotal = okM && okY ? monthly * 12 * years : null;
+    setT('sc-sub-total', subTotal !== null ? money(subTotal) : 'n/a');
+    setT('sc-once-total', okO ? money(once) : 'n/a');
+    setT('sc-diff', subTotal !== null && okO ? money(subTotal - once) : 'n/a');
+    var be = okM && okO && monthly > 0 ? once / monthly : null;
+    setT('sc-breakeven', okM && monthly === 0 ? 'No monthly fee, so no break-even' : (be !== null ? be.toFixed(1) + ' months' : 'n/a'));
+    setT('sc-cta', subTotal !== null && okO ? (subTotal - once >= 0 ? 'Over ' + years + (years === 1 ? ' year' : ' years') + ' the one-time price is ' + money(subTotal - once) + ' less than the monthly fees.' : 'Over ' + years + (years === 1 ? ' year' : ' years') + ' the one-time price is ' + money(once - subTotal) + ' more than the monthly fees.') : 'Enter a monthly fee, a number of years and a one-time price.');
+    msgBox('sc-msgs', msgs);
+  }
+
   // Forms: recalc on every change.
   var pairs = [
-    ['fc-form', foodCost], ['pc-form', primeCost], ['mm-form', markupMargin]
+    ['fc-form', foodCost], ['pc-form', primeCost], ['mm-form', markupMargin],
+    ['fv-form', foodVariance], ['sc-form', subscriptionCost]
   ];
   pairs.forEach(function (p) {
     var f = $(p[0]);
