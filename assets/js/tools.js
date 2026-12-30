@@ -115,7 +115,7 @@
 
     // Largest costs on one plate, including flat costs.
     var top = lines.map(function (l) { return { name: l.name, per: portionsOk ? l.cost / portions : 0 }; });
-    if (extras > 0) top.push({ name: 'Flat costs (sauce, garnish, container)', per: extras });
+    if (extras > 0) top.push({ name: 'Flat costs (box, container, extras)', per: extras });
     top.sort(function (a, b) { return b.per - a.per; });
     var list = $('fc-top');
     if (list) {

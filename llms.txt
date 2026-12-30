@@ -23,6 +23,7 @@
 - [Spreadsheets vs a job profit app](https://cleardeskiq.com/spreadsheets-vs-job-profit-app.html): when a spreadsheet is enough and where it breaks.
 - [Subscription field-service apps vs a one-time Windows app](https://cleardeskiq.com/subscription-field-service-vs-one-time-windows-app.html): a category comparison by cost over time, record location and offline use.
 - [Plumbers](https://cleardeskiq.com/trades/plumbers.html): change orders and extra work on site.
+- [Septic businesses](https://cleardeskiq.com/trades/septic.html): quotes, change orders, invoices and profit per job for installs and repairs. No routes, tank-due reminders or permits.
 - [Electricians](https://cleardeskiq.com/trades/electricians.html): material costs, crew hours and estimate against actual.
 - [Painters](https://cleardeskiq.com/trades/painters.html): prep and extra coats, deposits and progress billing.
 - [Handymen](https://cleardeskiq.com/trades/handymen.html): many small jobs, receipts and the profit review.
@@ -37,7 +38,7 @@
 
 ## Free calculators (run in the browser, nothing stored)
 
-- [All calculators](https://cleardeskiq.com/calculators/index.html): the full list of free tools.
+- [All calculators](https://cleardeskiq.com/calculators/): the full list of free tools.
 - [Job profit calculator](https://cleardeskiq.com/job-profit-calculator.html): contractor job costing; contract price, materials, labor hours times rate, subs and other costs give profit, margin % and the break-even price.
 - [Job profitability calculator](https://cleardeskiq.com/job-profitability-calculator.html): job price, cost, profit and margin.
 - [Estimate vs actual job cost calculator](https://cleardeskiq.com/estimate-vs-actual-job-profit-calculator.html): compares an estimate with the real cost.
@@ -46,6 +47,7 @@
 - [Markup vs margin calculator](https://cleardeskiq.com/markup-vs-margin-calculator.html): converts markup and margin both ways.
 - [Plate cost calculator](https://cleardeskiq.com/plate-cost-calculator.html): ingredient qty, unit cost and yield % give plate cost, food cost % and the price for a target food cost %.
 - [Food cost per plate calculator](https://cleardeskiq.com/food-cost-calculator.html): plate cost and food cost %.
+- [Pizza cost calculator](https://cleardeskiq.com/pizza-cost-calculator.html): cost per pizza with the box, an example by size, and the price for a target food cost.
 - [Prime cost calculator](https://cleardeskiq.com/prime-cost-calculator.html): food cost plus labor, against sales.
 - [Menu price calculator](https://cleardeskiq.com/menu-price-calculator.html): menu price for a target food cost.
 - [Food truck break-even calculator](https://cleardeskiq.com/food-truck-break-even-calculator.html): sales needed to cover costs.
@@ -64,7 +66,7 @@
 ## Help and questions
 
 - [FAQ](https://cleardeskiq.com/faq.html): 30 questions on price, Windows requirements, records, imports, exports and limits.
-- [Help center](https://cleardeskiq.com/help/index.html): steps, checks and help codes for the app.
+- [Help center](https://cleardeskiq.com/help/): steps, checks and help codes for the app.
 - [Who it's for](https://cleardeskiq.com/who-its-for.html): the kinds of business the app fits.
 - [Download](https://cleardeskiq.com/download.html): requirements and the Microsoft Store links.
 

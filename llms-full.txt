@@ -2,7 +2,7 @@
 
 Generated from the site HTML on 2026-11-14. Facts as stated on each page. Page map: https://cleardeskiq.com/llms.txt
 
-===== https://cleardeskiq.com/index.html
+===== https://cleardeskiq.com/
 Contractors
 Restaurants
 No subscription. Pay once, it's yours to keep.
@@ -144,7 +144,7 @@ Handymen
 Remodelers
 Landscapers
 
-===== https://cleardeskiq.com/contractors/index.html
+===== https://cleardeskiq.com/contractors/
 Home / For contractors
 For contractors · Available now
 Which jobs made money? Who still owes you?
@@ -283,7 +283,7 @@ Handymen
 Remodelers
 Landscapers
 
-===== https://cleardeskiq.com/restaurants/index.html
+===== https://cleardeskiq.com/restaurants/
 Contractors
 Restaurants
 What does each plate really cost? No subscription. Pay once, it's yours to keep.
