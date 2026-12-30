@@ -205,7 +205,7 @@
     set('eva-cost-pts', pts(r.costPoints));
     set('eva-price-pts', pts(r.pricePoints));
     r.lines.forEach(function (l, k) {
-      set('eva-line-' + k, (l.diff >= 0 ? '+' : '') + money0(l.diff) + ' (' + pts(l.points) + ')');
+      set('eva-line-' + k, (l.diff >= 0 ? '+' : '') + money0(l.diff) + ' (' + (isFinite(l.points) ? fmtFixed(l.points, 1) + '% of price' : 'n/a') + ')');
     });
     var cta = !ok ? 'Enter a bid price and a final price above $0 to see the fade.'
       : r.fadePoints > 0
@@ -280,7 +280,7 @@
     var r = menuPrice({ plate: val('mp-plate'), targetPct: val('mp-target'), roundStep: step, currentPrice: val('mp-current') });
     var ok = isFinite(r.price);
     set('mp-big', ok ? money(r.price) : 'n/a');
-    flag('mp-flag', ok ? (r.onTarget === null ? 'Set a current price to compare' : (r.onTarget ? 'Current price on target' : 'Current price above target'))
+    flag('mp-flag', ok ? (r.onTarget === null ? 'Set a current price to compare' : (r.onTarget ? 'Food cost on target' : 'Food cost over target at the current price'))
       : 'Check the inputs', ok && r.onTarget !== false ? 'good' : 'thin');
     set('mp-pct', ok ? pct2(r.foodPctAtPrice) : 'n/a');
     set('mp-profit', ok ? money(r.profitPerPlate) : 'n/a');
